@@ -1,0 +1,83 @@
+{
+  "titulo": "Teto do MEI: R$ 81 mil em 2026, R$ 110 mil em 2027 e R$ 140 mil em 2028 (LC 238/2026) + o que acontece se passar do limite este ano",
+  "data": "2026-11-29",
+  "horario": "19:00",
+  "musica": "trilha-1-lofi.mp3",
+  "volume_musica": 0.28,
+  "fontes": [
+    "https://planalto.gov.br/ccivil_03/leis/lcp/lcp238.htm (LC 238/2026, DOU 21/10/2026 ed. extra: art. 2º R$ 110.000 em 2027 e R$ 9.166,67/mês no início de atividade; art. 18-A §1º R$ 140.000 a partir de 1º/01/2028 (art. 10, I); arts. 5º-7º remissão de créditos da União de MEI até 13/10/2026, com condições, regulamentação da PGFN (art. 9º); art. 3º condiciona a ampliação à previsão da renúncia na LOA 2027-2029)",
+    "https://fenacon.org.br/noticias/sancionada-lei-que-amplia-limite-de-faturamento-do-mei/ (sanção 21/10/2026; R$ 81 mil hoje, R$ 110 mil em 2027, R$ 140 mil em 2028; perdão de contribuições previdenciárias em atraso com multas e juros)",
+    "https://www.gov.br/memp/pt-br/teto-do-mei (regras atuais: até 20% acima do teto, R$ 97.200, DAS complementar sobre o excesso e ME no ano seguinte; acima de 20%, desenquadramento retroativo ao início do ano)",
+    "https://garciacont.com.br/artigos/mei-limite-81-mil-o-que-fazer-ate-dezembro (19/11/2026: R$ 81 mil vale para 2026, LC 238 não retroage; regra dos 20%)",
+    "https://simplifique.contmatic.com.br/blogs/mei-2026-limite-faturamento-o-que-muda (excesso até 20%: desenquadramento em janeiro do ano seguinte; acima de 20%: retroage a janeiro do ano corrente)"
+  ],
+  "rodape": "Conteúdo educativo • Fonte: Lei Complementar 238/2026",
+  "abertura": {
+    "leao": true,
+    "gancho": {
+      "linha1": "MEI, O TETO VAI SUBIR",
+      "destaque": "R$ 110 MIL EM 2027",
+      "linha2": "(mas 2026 ainda é R$ 81 mil)"
+    }
+  },
+  "segmentos": [
+    {
+      "fala": "MEI, o teto de faturamento vai subir. Mas calma: em dois mil e vinte e seis, ainda vale o limite de oitenta e um mil reais.",
+      "cartela": [
+        {"t": "Teto do MEI vai subir", "peso": "black", "tam": 76, "gap": 30},
+        {"caixa": "2026: ainda R$ 81 mil", "cor": "vermelho", "tam": 72},
+        {"t": "a lei nova não vale pra este ano", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Quem muda é a Lei Complementar duzentos e trinta e oito, sancionada em outubro. O aumento vem em duas etapas.",
+      "cartela": [
+        {"t": "Lei Complementar 238", "peso": "black", "tam": 78, "gap": 30},
+        {"caixa": "sancionada em 21/10", "cor": "dourado", "tam": 76},
+        {"t": "aumento em duas etapas", "tam": 52, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Em dois mil e vinte e sete, o teto vai pra cento e dez mil reais por ano. E em dois mil e vinte e oito, pra cento e quarenta mil.",
+      "cartela": [
+        {"t": "2027: R$ 110 mil", "peso": "black", "tam": 90, "gap": 30},
+        {"caixa": "2028: R$ 140 mil", "cor": "verde", "tam": 86},
+        {"t": "por ano de faturamento", "tam": 52, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "E se você já passou dos oitenta e um mil este ano? Até vinte por cento a mais, ou seja, noventa e sete mil e duzentos, você paga um DAS extra sobre o excesso e vira microempresa em janeiro.",
+      "cartela": [
+        {"t": "Passou até 20%?", "peso": "black", "tam": 86, "gap": 30},
+        {"caixa": "até R$ 97.200", "cor": "dourado", "tam": 82},
+        {"t": "DAS extra + microempresa em janeiro", "tam": 44, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Passou disso? O desenquadramento volta pra janeiro deste ano, e você paga como microempresa o ano todo.",
+      "cartela": [
+        {"t": "Passou mais de 20%?", "peso": "black", "tam": 78, "gap": 30},
+        {"caixa": "volta pra janeiro", "cor": "vermelho", "tam": 80},
+        {"t": "imposto de microempresa no ano todo", "tam": 44, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "A lei também perdoa dívidas antigas do MEI com a União, mas com condições. Cada caso é um caso: fale com o seu contador.",
+      "cartela": [
+        {"t": "Perdão de dívidas antigas", "peso": "black", "tam": 66, "gap": 30},
+        {"caixa": "com condições", "cor": "branco", "tam": 80},
+        {"t": "fale com seu contador", "tam": 54, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Manda pro seu amigo MEI. E segue o Mata o Leão!",
+      "cartela": [
+        {"t": "Siga o", "tam": 60, "cor": "cinza", "gap": 10},
+        {"t": "MATA O LEÃO", "peso": "black", "tam": 120, "cor": "dourado", "gap": 10},
+        {"t": "imposto sem complicação", "peso": "semi", "tam": 52, "gap": 0}
+      ]
+    }
+  ],
+  "titulo_tiktok": "Teto do MEI sobe pra R$ 110 mil em 2027",
+  "legenda": "MEI, o teto vai subir, mas em 2026 ainda vale R$ 81 mil 🦁\n\n📜 Lei Complementar 238/2026, sancionada em 21/10\n📈 2027: limite de R$ 110 mil por ano (quem abrir no meio do ano: R$ 9.166,67 por mês de atividade). 2028: R$ 140 mil\n⚠️ Passou de R$ 81 mil em 2026? Até 20% a mais (R$ 97.200): DAS complementar sobre o excesso e vira microempresa em janeiro. Acima disso: desenquadramento retroativo a janeiro deste ano\n🤝 A lei também perdoa dívidas antigas do MEI com a União, com condições e regras da PGFN\nℹ️ A lei condiciona a ampliação à previsão no Orçamento. Dúvida no seu caso? Fale com seu contador\n\nVocê tá perto do limite este ano? Conta aqui 👇\n\nConteúdo educativo • Fonte: Lei Complementar 238/2026\n\n#impostos #mei #microempreendedor #simplesnacional #empreendedorismo #pequenaempresa #mataoleao"
+}
