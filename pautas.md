@@ -16,6 +16,7 @@ lei ou resolução. Temas com data ficam no topo e têm prioridade na semana cer
 - [x] Split payment: o imposto separado na hora do pagamento — 29/10
 - [x] O que muda na nota fiscal em 2027 — 22/11 (novas datas do Ato Conjunto 7/2026 para o Simples)
 - [x] MEI na reforma tributária: o que muda e o que não muda — 03/11
+- [x] Teto do MEI: R$ 81 mil em 2026, R$ 110 mil em 2027, R$ 140 mil em 2028 (LC 238/2026) — 29/11
 - [x] Cesta básica com alíquota zero: o que entra — 04/11
 - [x] Cashback do imposto para famílias de baixa renda — 12/11
 - [x] Imposto Seletivo ("imposto do pecado"): sobre o quê — 06/11 (alíquotas 2027 da MP 1.399/2026)
