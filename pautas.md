@@ -32,6 +32,7 @@ lei ou resolução. Temas com data ficam no topo e têm prioridade na semana cer
 - [x] Venda de imóvel: quando não paga ganho de capital — 13/11
 - [x] Malha fina: erros mais comuns — 18/11 (3 motivos + como conferir no e-CAC)
 - [x] Despesas que abatem (saúde x educação) — 11/11
+- [x] PGBL: aporte até o fim do ano abate até 12% da renda tributável (VGBL não) — 01/12
 
 ## Direitos da pessoa com deficiência
 - [x] Escola de filho autista abatida inteira no IR como despesa médica (Tema 324 TNU) — 26/10
