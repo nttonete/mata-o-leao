@@ -1,0 +1,206 @@
+{
+  "titulo": "PGBL no fim do ano: aporte feito em 2026 abate até 12% da renda tributável na declaração de 2027 (só modelo completo, precisa contribuir pro INSS/regime próprio; VGBL não abate; no resgate, IR sobre o total)",
+  "data": "2026-12-01",
+  "horario": "19:00",
+  "musica": "trilha-2-pop.mp3",
+  "volume_musica": 0.5,
+  "fontes": [
+    "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/perguntas-frequentes/imposto-de-renda/dirpf/deducoes/despesa-de-previdencia-privada (Receita: previdência privada deduz até 12% do rendimento tributável; VGBL não)",
+    "https://www.portaltributario.com.br/irpf/qual-e-o-limite-para-deducao-na-declaracao-de-ajuste-anual.htm (reproduz P&R IRPF da RFB: limite de 12% do total dos rendimentos computados na base de cálculo)",
+    "https://online.crcsp.org.br/portal/noticias/noticia.asp?c=10892 (CRC-SP, 08/05/2026: até 12% no modelo completo; VGBL não deduz; IR sobre o total no resgate; tabela regressiva 35% a 10%)",
+    "https://diariodonordeste.verdesmares.com.br/negocios/pgbl-pode-gerar-economia-de-ate-12-no-imposto-de-renda-em-2026-veja-como-declarar-1.3759027 (27/04/2026, CRC-CE: modelo completo + contribuir para INSS ou regime próprio; aporte até o fim do ano)",
+    "https://cqcs.com.br/noticia/pgbl-pode-reduzir-o-ir-de-2027-com-aportes-feitos-ainda-em-2026 (24/11/2026: aportes de 2026 contam no IR 2027; declaração completa + INSS/regime próprio; VGBL não deduz; prazo operacional de seguradora antes de 31/12)",
+    "https://www.infomoney.com.br/minhas-financas/ultima-chamada-invista-em-pgbl-ate-dezembro-e-pague-menos-no-ir-2026/ (aporte até o fim do ano; só declaração completa; IR sobre o total no resgate = postergação)"
+  ],
+  "rodape": "Conteúdo educativo • Fonte: Receita Federal (P&R IRPF)",
+  "abertura": {
+    "leao": true,
+    "gancho": {
+      "linha1": "PREVIDÊNCIA PRIVADA",
+      "destaque": "ABATE NO IR?",
+      "linha2": "(só até o fim de dezembro)"
+    }
+  },
+  "segmentos": [
+    {
+      "fala": "Dá pra abater do imposto de renda o que você coloca na previdência privada? Dá, mas só até o fim de dezembro, e não pra todo mundo.",
+      "cartela": [
+        {
+          "t": "Previdência privada",
+          "peso": "black",
+          "tam": 80,
+          "gap": 30
+        },
+        {
+          "caixa": "abate no IR?",
+          "cor": "dourado",
+          "tam": 86
+        },
+        {
+          "t": "só até o fim de dezembro",
+          "tam": 52,
+          "cor": "cinza",
+          "gap": 0
+        }
+      ]
+    },
+    {
+      "fala": "O nome é PGBL. O que você aplicar até o fim do ano abate na declaração do ano que vem, até doze por cento da sua renda tributável.",
+      "cartela": [
+        {
+          "t": "PGBL",
+          "peso": "black",
+          "tam": 120,
+          "gap": 30
+        },
+        {
+          "caixa": "até 12% da renda",
+          "cor": "verde",
+          "tam": 82
+        },
+        {
+          "t": "aplicou em 2026 → declaração de 2027",
+          "tam": 42,
+          "cor": "cinza",
+          "gap": 0
+        }
+      ]
+    },
+    {
+      "fala": "Exemplo: teve cem mil reais de renda tributável? Dá pra abater até doze mil.",
+      "cartela": [
+        {
+          "t": "Renda tributável: R$ 100 mil",
+          "peso": "black",
+          "tam": 60,
+          "gap": 30
+        },
+        {
+          "caixa": "abate até R$ 12 mil",
+          "cor": "dourado",
+          "tam": 78
+        },
+        {
+          "t": "da base do imposto",
+          "tam": 52,
+          "cor": "cinza",
+          "gap": 0
+        }
+      ]
+    },
+    {
+      "fala": "Mas precisa fazer a declaração completa e contribuir pro INSS, ou pro regime próprio, se for servidor.",
+      "cartela": [
+        {
+          "t": "Duas condições",
+          "peso": "black",
+          "tam": 86,
+          "gap": 30
+        },
+        {
+          "caixa": "declaração completa",
+          "cor": "branco",
+          "tam": 72
+        },
+        {
+          "t": "+ contribuir pro INSS ou regime próprio",
+          "tam": 40,
+          "cor": "cinza",
+          "gap": 0
+        }
+      ]
+    },
+    {
+      "fala": "Atenção: o VGBL, o outro tipo de previdência, não abate nada.",
+      "cartela": [
+        {
+          "t": "E o VGBL?",
+          "peso": "black",
+          "tam": 96,
+          "gap": 30
+        },
+        {
+          "caixa": "não abate",
+          "cor": "vermelho",
+          "tam": 90
+        },
+        {
+          "t": "só o PGBL entra na dedução",
+          "tam": 50,
+          "cor": "cinza",
+          "gap": 0
+        }
+      ]
+    },
+    {
+      "fala": "E não é isenção: no resgate do PGBL, você paga imposto sobre o valor total. Na prática, o imposto é adiado.",
+      "cartela": [
+        {
+          "t": "Não é isenção",
+          "peso": "black",
+          "tam": 90,
+          "gap": 30
+        },
+        {
+          "caixa": "imposto adiado",
+          "cor": "dourado",
+          "tam": 84
+        },
+        {
+          "t": "no resgate, IR sobre o valor total",
+          "tam": 44,
+          "cor": "cinza",
+          "gap": 0
+        }
+      ]
+    },
+    {
+      "fala": "Vale a pena no seu caso? Fale com o seu contador. E veja o prazo do seu banco, que pode fechar antes.",
+      "cartela": [
+        {
+          "t": "Vale a pena pra você?",
+          "peso": "black",
+          "tam": 72,
+          "gap": 30
+        },
+        {
+          "caixa": "fale com seu contador",
+          "cor": "branco",
+          "tam": 66
+        },
+        {
+          "t": "e veja o prazo do seu banco",
+          "tam": 50,
+          "cor": "cinza",
+          "gap": 0
+        }
+      ]
+    },
+    {
+      "fala": "Manda pra quem faz a declaração completa. E segue o Mata o Leão!",
+      "cartela": [
+        {
+          "t": "Siga o",
+          "tam": 60,
+          "cor": "cinza",
+          "gap": 10
+        },
+        {
+          "t": "MATA O LEÃO",
+          "peso": "black",
+          "tam": 120,
+          "cor": "dourado",
+          "gap": 10
+        },
+        {
+          "t": "imposto sem complicação",
+          "peso": "semi",
+          "tam": 52,
+          "gap": 0
+        }
+      ]
+    }
+  ],
+  "titulo_tiktok": "PGBL abate até 12% no IR: só até dezembro",
+  "legenda": "Previdência privada abate no imposto de renda? Depende de qual 🦁\n\n💰 PGBL: o que você aplicar até o fim de 2026 pode ser abatido na declaração de 2027, até 12% da renda tributável do ano\n📋 Condições: declaração completa e contribuição pro INSS ou regime próprio. Na simplificada, não faz diferença\n❌ VGBL não abate\n⏳ Não é isenção: no resgate do PGBL, o IR incide sobre o valor total (contribuições + rendimentos). Na prática, o imposto é adiado\n🏦 Bancos e seguradoras costumam ter prazo próprio antes do fim do ano. Confira o seu\n\nVocê faz declaração completa ou simplificada? Conta aqui 👇\n\nConteúdo educativo, não é recomendação de investimento. Fonte: Receita Federal (P&R IRPF)\n\n#impostos #impostoderenda #pgbl #previdenciaprivada #educacaofinanceira #mataoleao"
+}
