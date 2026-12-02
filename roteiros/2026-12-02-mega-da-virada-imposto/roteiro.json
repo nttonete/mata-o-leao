@@ -1,0 +1,91 @@
+{
+  "titulo": "Mega da Virada e imposto: prêmio de loteria tem 30% de IR retido na fonte pela Caixa (tributação exclusiva, só informa na declaração); bolão: titular recebe e repassa sem nova tributação, com prova da aposta conjunta; quem recebe declara como isento",
+  "data": "2026-12-02",
+  "horario": "19:00",
+  "musica": "trilha-1-lofi.mp3",
+  "volume_musica": 0.28,
+  "fontes": [
+    "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf (P&R IRPF 2026, perguntas 316 e 317: prêmios de loteria em dinheiro tributados exclusivamente na fonte a 30% – Lei 4.506/1964 art. 14, RIR/2018 art. 732; aposta conjunta: repasse sem nova incidência, com prova idônea, co-apostador declara como isento e o titular informa os pagamentos – Lei 11.941/2009 art. 56)",
+    "https://www.brasil247.com/tendencias/2026/11/17/ganhou-na-mega-sena-veja-quanto-do-premio-fica-com-a-receita-federal-e-como-declarar-o-dinheiro/ (17/11/2026: 30% retido na fonte pela Caixa, Lei 4.506/1964 art. 14; ficha de tributação exclusiva, sem novo imposto no ajuste; bolão informal: repasse como rendimento isento com prova)",
+    "https://www.infomoney.com.br/minhas-financas/mega-sena-30-anos-imposto-de-renda-regras/ (24/05/2026: alíquota de 30% retida na fonte)",
+    "https://www.uai.com.br/loteria/2026/06/22/ficou-milionario-na-loteria-quanto-de-imposto-de-renda-voce-vai-pagar/ (22/06/2026: 30% de IR retido na fonte)",
+    "https://www.contabeis.com.br/noticias/62622/ir-como-declarar-premios-de-loterias/ (prêmios tributados exclusivamente na fonte, tributação definitiva; declarar na ficha de tributação exclusiva)"
+  ],
+  "rodape": "Conteúdo educativo • Fonte: Receita Federal (P&R IRPF 2026)",
+  "abertura": {
+    "leao": true,
+    "gancho": {
+      "linha1": "GANHOU NA MEGA?",
+      "destaque": "O LEÃO LEVA 30%",
+      "linha2": "(e no bolão, como fica?)"
+    }
+  },
+  "segmentos": [
+    {
+      "fala": "Ganhou na Mega da Virada? Antes do dinheiro cair na sua conta, o Leão já pegou a parte dele.",
+      "cartela": [
+        {"t": "Ganhou na Mega da Virada?", "peso": "black", "tam": 70, "gap": 30},
+        {"caixa": "o Leão vem primeiro", "cor": "dourado", "tam": 80},
+        {"t": "antes de cair na sua conta", "tam": 50, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Prêmio de loteria da Caixa tem trinta por cento de imposto de renda, descontado direto na fonte.",
+      "cartela": [
+        {"t": "Prêmio de loteria", "peso": "black", "tam": 84, "gap": 30},
+        {"caixa": "30% de IR", "cor": "vermelho", "tam": 100},
+        {"t": "descontado na fonte, pela Caixa", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Ou seja: de cada cem reais de prêmio, trinta ficam com a Receita.",
+      "cartela": [
+        {"t": "A cada R$ 100 de prêmio", "peso": "black", "tam": 66, "gap": 30},
+        {"caixa": "R$ 30 vão pro IR", "cor": "dourado", "tam": 86},
+        {"t": "R$ 70 ficam com você", "tam": 52, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "E acabou aí. É tributação exclusiva: na declaração, você só informa o prêmio, na ficha de tributação exclusiva. Não paga de novo.",
+      "cartela": [
+        {"t": "Tributação exclusiva", "peso": "black", "tam": 78, "gap": 30},
+        {"caixa": "não paga de novo", "cor": "verde", "tam": 84},
+        {"t": "na declaração, só informa o prêmio", "tam": 44, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "E o bolão com os amigos? O prêmio sai no nome de quem está com o recibo, já com o imposto descontado.",
+      "cartela": [
+        {"t": "E o bolão?", "peso": "black", "tam": 100, "gap": 30},
+        {"caixa": "sai no nome do recibo", "cor": "branco", "tam": 70},
+        {"t": "já com os 30% descontados", "tam": 50, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Ele pode repassar a parte de cada um sem imposto novo. Mas todo mundo precisa ter como provar que a aposta foi conjunta.",
+      "cartela": [
+        {"t": "Repasse pros amigos", "peso": "black", "tam": 76, "gap": 30},
+        {"caixa": "sem imposto novo", "cor": "verde", "tam": 84},
+        {"t": "mas guarde prova da aposta conjunta", "tam": 42, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Quem recebeu a parte declara como rendimento isento. Quem repassou informa os pagamentos. Na dúvida, fale com o seu contador.",
+      "cartela": [
+        {"t": "Na declaração", "peso": "black", "tam": 90, "gap": 30},
+        {"caixa": "cota recebida = isenta", "cor": "dourado", "tam": 68},
+        {"t": "quem repassou informa os pagamentos", "tam": 42, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Manda pro grupo do bolão. E segue o Mata o Leão!",
+      "cartela": [
+        {"t": "Siga o", "tam": 60, "cor": "cinza", "gap": 10},
+        {"t": "MATA O LEÃO", "peso": "black", "tam": 120, "cor": "dourado", "gap": 10},
+        {"t": "imposto sem complicação", "peso": "semi", "tam": 52, "gap": 0}
+      ]
+    }
+  ],
+  "titulo_tiktok": "Mega da Virada: quanto o Leão leva do prêmio",
+  "legenda": "Ganhou na Mega da Virada? O Leão chega antes de você 🦁\n\n💰 Prêmio de loteria da Caixa tem 30% de imposto de renda, descontado na fonte: de cada R$ 100, R$ 30 vão pra Receita\n📋 É tributação exclusiva: na declaração você só informa o prêmio, na ficha de rendimentos sujeitos à tributação exclusiva. Não paga de novo\n👥 Bolão entre amigos: o prêmio sai no nome de quem tem o recibo, já com o imposto descontado. O repasse da parte de cada um não paga imposto de novo, desde que dê pra provar que a aposta foi conjunta\n🧾 Quem recebeu a cota declara como rendimento isento; quem repassou informa os pagamentos\n\nVai fazer bolão esse ano? Marca o pessoal do grupo 👇\n\nConteúdo educativo. Fonte: Receita Federal (Perguntas e Respostas IRPF 2026)\n\n#impostos #impostoderenda #megadavirada #loteria #bolao #mataoleao"
+}
