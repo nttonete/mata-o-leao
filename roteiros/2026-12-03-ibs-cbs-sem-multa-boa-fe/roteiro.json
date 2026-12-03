@@ -1,0 +1,81 @@
+{
+  "titulo": "IBS e CBS em 2027 sem multa para quem age de boa-fé: Ato Conjunto RFB/CGIBS nº 9/2026 (Programa Nacional de Conformidade Tributária) afasta penalidade por obrigação acessória ligada a dúvida de interpretação, com 5 requisitos; não perdoa tributo; adesão automática; vale até 31/12/2027",
+  "data": "2026-12-03",
+  "horario": "19:00",
+  "musica": "trilha-2-pop.mp3",
+  "volume_musica": 0.5,
+  "fontes": [
+    "https://cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf (Ato Conjunto RFB/CGIBS nº 9, de 1º/12/2026: art. 1º exercício de 2027; art. 3º enquadramento automático de todos os contribuintes sujeitos ao IBS e à CBS, salvo manifestação em contrário; art. 4º permanência: boa-fé, atender às comunicações e corrigir inconsistências no prazo; art. 6º não caracteriza descumprimento de obrigação acessória, sem penalidade, divergência interpretativa com 5 requisitos cumulativos; art. 7º comunicações não afastam espontaneidade; art. 12 efeitos até 31/12/2027)",
+    "https://www.contabeis.com.br/noticias/81384/ibs-e-cbs-empresas-de-boa-fe-terao-protecao-contra-multas-em-2027/ (02/12/2026: afasta penalidades por descumprimento de obrigações acessórias em dúvida relevante sem regulamentação; adesão automática; até 31/12/2027)",
+    "https://www.mixvale.com.br/2026/12/02/receita-federal-e-cgibs-regulamentam-regra-que-protege-empresas-de-multas-do-ibs-e-da-cbs-em-2027/ (02/12/2026: 5 requisitos cumulativos; não é perdão generalizado; adesão automática)"
+  ],
+  "rodape": "Conteúdo educativo • Fonte: Ato Conjunto RFB/CGIBS nº 9/2026",
+  "abertura": {
+    "leao": true,
+    "gancho": {
+      "linha1": "IBS E CBS EM 2027",
+      "destaque": "MULTA POR DÚVIDA?",
+      "linha2": "(nova regra protege a boa-fé)"
+    }
+  },
+  "segmentos": [
+    {
+      "fala": "Em 2027 começam a CBS e o IBS. E se a sua empresa entender uma regra nova de um jeito, e o Fisco de outro? Leva multa?",
+      "cartela": [
+        {"t": "CBS e IBS em 2027", "peso": "black", "tam": 76, "gap": 30},
+        {"caixa": "regra nova, dúvida nova", "cor": "dourado", "tam": 70},
+        {"t": "e se o Fisco entender diferente?", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "A Receita e o Comitê Gestor do IBS publicaram uma regra pra isso: o Programa Nacional de Conformidade Tributária, válido pra 2027.",
+      "cartela": [
+        {"t": "Receita + Comitê do IBS", "peso": "black", "tam": 64, "gap": 30},
+        {"caixa": "Programa de Conformidade", "cor": "branco", "tam": 64},
+        {"t": "Ato Conjunto nº 9, vale pra 2027", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Ele afasta a multa de obrigação acessória, como nota fiscal e declarações, quando o problema vem de uma dúvida de interpretação.",
+      "cartela": [
+        {"t": "Dúvida de interpretação", "peso": "black", "tam": 66, "gap": 30},
+        {"caixa": "sem multa", "cor": "verde", "tam": 100},
+        {"t": "em nota fiscal e declarações", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Mas tem condição: a dúvida precisa ser relevante, sem regra ou orientação oficial na época, e a sua leitura precisa ter fundamento técnico.",
+      "cartela": [
+        {"t": "Condições", "peso": "black", "tam": 96, "gap": 30},
+        {"caixa": "dúvida sem orientação oficial", "cor": "dourado", "tam": 60},
+        {"t": "e interpretação com fundamento técnico", "tam": 40, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "E tem que ser de boa-fé: sem omitir operação, sem tentar pagar menos e sem esconder informação do Fisco.",
+      "cartela": [
+        {"t": "Só vale de boa-fé", "peso": "black", "tam": 76, "gap": 30},
+        {"caixa": "nada de omitir", "cor": "vermelho", "tam": 84},
+        {"t": "nem tentar pagar menos", "tam": 50, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Atenção: não perdoa o imposto. A entrada é automática, mas se o Fisco mandar aviso, responda e corrija no prazo.",
+      "cartela": [
+        {"t": "O imposto continua", "peso": "black", "tam": 74, "gap": 30},
+        {"caixa": "entrada automática", "cor": "branco", "tam": 76},
+        {"t": "recebeu aviso? corrija no prazo", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Na dúvida sobre a sua empresa, fale com o seu contador. E segue o Mata o Leão!",
+      "cartela": [
+        {"t": "Siga o", "tam": 60, "cor": "cinza", "gap": 10},
+        {"t": "MATA O LEÃO", "peso": "black", "tam": 120, "cor": "dourado", "gap": 10},
+        {"t": "imposto sem complicação", "peso": "semi", "tam": 52, "gap": 0}
+      ]
+    }
+  ],
+  "titulo_tiktok": "IBS e CBS: multa por dúvida em 2027?",
+  "legenda": "Em 2027 começam a CBS e o IBS. E se a sua empresa interpretar uma regra nova de um jeito e o Fisco de outro? 🦁\n\n📌 A Receita e o Comitê Gestor do IBS criaram o Programa Nacional de Conformidade Tributária, válido pra 2027 (Ato Conjunto RFB/CGIBS nº 9/2026)\n✅ Ele afasta a multa por obrigação acessória (nota fiscal, declarações) quando o problema vem de dúvida de interpretação relevante, sem regra ou orientação oficial na época, e com leitura tecnicamente fundamentada\n⚠️ Só vale de boa-fé: sem omitir operação, sem tentar pagar menos e sem esconder informação\n🧾 Não perdoa o imposto. A entrada é automática, mas é preciso responder aos avisos do Fisco e corrigir no prazo\n\nSua empresa já está se preparando pra 2027? Conta aqui 👇\n\nConteúdo educativo. Fonte: Ato Conjunto RFB/CGIBS nº 9/2026\n\n#impostos #reformatributaria #ibs #cbs #empresa #contabilidade #mataoleao"
+}
