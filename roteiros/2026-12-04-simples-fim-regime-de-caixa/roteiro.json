@@ -1,0 +1,86 @@
+{
+  "titulo": "Simples: fim do regime de caixa. Resolução CGSN nº 196/2026: ME e EPP que usaram regime de caixa em 2026 incluem na apuração de dezembro/2026 os valores ainda não recebidos de vendas e serviços feitos até 31/12/2026, inclusive parcelas não vencidas; recebimento posterior não é tributado de novo; a partir de 2027 a receita conta no faturamento (emissão do documento fiscal)",
+  "data": "2026-12-04",
+  "horario": "19:00",
+  "musica": "trilha-1-lofi.mp3",
+  "volume_musica": 0.28,
+  "fontes": [
+    "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria (Receita Federal: Resolução CGSN nº 196/2026; valores não recebidos até 31/12/2026 entram na apuração de dezembro/2026; faturamento como regra geral)",
+    "https://online.crcsp.org.br/portal/noticias/noticia.asp?c=11486 (CRC-SP, 26/11/2026: empresas que utilizaram o regime de caixa em 2026; valores ainda não recebidos até 31/12/2026, relativos a operações até essa data, incluídos na apuração de dezembro/2026; recebimento posterior não resultará em nova tributação; receita reconhecida na emissão do documento fiscal)",
+    "https://www.crcmt.org.br/noticias/novas-regras-do-simples-nacional-impactam-o-encerramento-de-2026-e-o-planejamento-tributario-para-2027.html (CRC-MT, 24/11/2026: ME e EPP optantes pelo regime de caixa em 2026; inclusive parcelas não vencidas; recebimento posterior não implica nova tributação; a partir de 1º/01/2027 regime de caixa deixa de ser permitido; faturamento independentemente do recebimento)",
+    "https://blog.contmatic.com.br/simples-nacional-como-fechar-dezembro-de-2026-com-a-resolucao-cgsn-no-196/ (Contmatic, 24/11/2026: vale inclusive para parcelas não vencidas; empresa pode ter DAS a pagar antes de receber do cliente; conferir contas a receber em 31/12)",
+    "https://paraibabusiness.com.br/simples-nacional-vendas-a-receber-entram-na-apuracao-de-dezembro-define-cgsn/ (exemplo de venda parcelada com parcelas a receber em 31/12 entrando na base de dezembro)"
+  ],
+  "rodape": "Conteúdo educativo • Fonte: Resolução CGSN nº 196/2026",
+  "abertura": {
+    "leao": true,
+    "gancho": {
+      "linha1": "SIMPLES NACIONAL",
+      "destaque": "FIM DO REGIME DE CAIXA",
+      "linha2": "(o que falta receber entra em dezembro)"
+    }
+  },
+  "segmentos": [
+    {
+      "fala": "Sua empresa é do Simples e paga imposto só quando o cliente paga? Atenção, porque isso muda agora em dezembro.",
+      "cartela": [
+        {"t": "Paga imposto só", "peso": "black", "tam": 76, "gap": 10},
+        {"t": "quando recebe?", "peso": "black", "tam": 76, "gap": 30},
+        {"caixa": "isso muda em dezembro", "cor": "vermelho", "tam": 66},
+        {"t": "empresas do Simples", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "É o regime de caixa. A partir de 2027, ele deixa de valer no Simples: a receita passa a contar quando a nota fiscal é emitida.",
+      "cartela": [
+        {"t": "Regime de caixa", "peso": "black", "tam": 80, "gap": 30},
+        {"caixa": "acaba em 2027", "cor": "dourado", "tam": 84},
+        {"t": "receita conta na emissão da nota", "tam": 44, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "E o que ficou pra receber? O Comitê Gestor do Simples decidiu: o que você vendeu até 31 de dezembro e ainda não recebeu entra na apuração de dezembro de 2026.",
+      "cartela": [
+        {"t": "Vendeu e não recebeu", "peso": "black", "tam": 68, "gap": 10},
+        {"t": "até 31/12?", "peso": "black", "tam": 68, "gap": 30},
+        {"caixa": "entra em dezembro", "cor": "dourado", "tam": 76},
+        {"t": "apuração de dezembro de 2026", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Isso vale até pras parcelas que ainda nem venceram. Vendeu em dez vezes? O que falta receber entra em dezembro.",
+      "cartela": [
+        {"t": "Até parcela a vencer", "peso": "black", "tam": 70, "gap": 30},
+        {"caixa": "vendeu em 10x?", "cor": "branco", "tam": 84},
+        {"t": "o saldo entra em dezembro", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "A boa notícia: quando o dinheiro cair em 2027, você não paga de novo. Essa receita já foi tributada.",
+      "cartela": [
+        {"t": "Recebeu em 2027?", "peso": "black", "tam": 76, "gap": 30},
+        {"caixa": "não paga de novo", "cor": "verde", "tam": 80},
+        {"t": "já foi tributado em dezembro", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Então confira o seu contas a receber e se organize: o imposto pode chegar antes do dinheiro do cliente.",
+      "cartela": [
+        {"t": "Confira o", "peso": "black", "tam": 76, "gap": 10},
+        {"t": "contas a receber", "peso": "black", "tam": 76, "gap": 30},
+        {"caixa": "imposto antes do dinheiro", "cor": "vermelho", "tam": 62},
+        {"t": "separe o caixa pra isso", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Cada caso é um caso, então fale com o seu contador. E segue o Mata o Leão!",
+      "cartela": [
+        {"t": "Siga o", "tam": 60, "cor": "cinza", "gap": 10},
+        {"t": "MATA O LEÃO", "peso": "black", "tam": 120, "cor": "dourado", "gap": 10},
+        {"t": "imposto sem complicação", "peso": "semi", "tam": 52, "gap": 0}
+      ]
+    }
+  ],
+  "titulo_tiktok": "Simples: fim do regime de caixa",
+  "legenda": "Sua empresa é do Simples e paga imposto só quando o cliente paga? Isso muda agora 🦁\n\n📌 A partir de 2027, o regime de caixa deixa de valer no Simples: a receita conta na emissão da nota fiscal\n🧾 Pela Resolução CGSN nº 196/2026, quem usou o regime de caixa em 2026 inclui na apuração de dezembro/2026 o que vendeu até 31/12 e ainda não recebeu, até as parcelas que não venceram\n✅ Quando o dinheiro cair em 2027, não tributa de novo\n⚠️ O imposto pode chegar antes do dinheiro do cliente: confira o contas a receber e fale com o seu contador\n\nSua empresa vende parcelado? Conta aqui 👇\n\nConteúdo educativo. Fonte: Resolução CGSN nº 196/2026\n\n#impostos #simplesnacional #empresa #contabilidade #reformatributaria #mataoleao"
+}
