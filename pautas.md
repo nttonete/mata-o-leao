@@ -22,6 +22,7 @@ lei ou resolução. Temas com data ficam no topo e têm prioridade na semana cer
 - [x] Imposto Seletivo ("imposto do pecado"): sobre o quê — 06/11 (alíquotas 2027 da MP 1.399/2026)
 - [x] Simples x regime regular de IBS/CBS: quem vende para empresa x quem vende para consumidor — 25/11
 - [x] Sem multa em 2027 por dúvida de interpretação de boa-fé no IBS/CBS (Ato Conjunto RFB/CGIBS nº 9/2026) — 03/12
+- [x] Simples: fim do regime de caixa, o que não foi recebido até 31/12/2026 entra na apuração de dezembro (Resolução CGSN nº 196/2026) — 04/12
 
 ## Imposto de Renda
 - [x] Isenção até R$ 5 mil: quem ganha e como aparece no contracheque — 27/10
