@@ -1,0 +1,86 @@
+{
+  "titulo": "MEI: perdão das dívidas do INSS (LC 238/2026 e Portaria Conjunta RFB/PGFN nº 740/2026): contribuição previdenciária do MEI vencida até 13/10/2026, com juros e multas, inscrita ou não em dívida ativa, extinta automaticamente em 1º/01/2027; ICMS e ISS fora; condição: pagar em dia as competências de janeiro a junho de 2027 (vencimentos de fevereiro a julho), senão a remissão é cancelada e a dívida volta; sem devolução do que já foi pago; débito em ação judicial exige desistência",
+  "data": "2026-12-05",
+  "horario": "19:00",
+  "musica": "trilha-2-pop.mp3",
+  "volume_musica": 0.5,
+  "fontes": [
+    "https://www.legisweb.com.br/legislacao/?id=503586 (texto da Portaria Conjunta RFB/PGFN nº 740/2026: art. 2º contribuição do art. 18-A §3º V 'a' da LC 123 vencida até 13/10/2026, com juros, multas e encargos; §2º não abrange ICMS e ISS; art. 3º extinção em 1º/01/2027; art. 4º de ofício, exceto ação judicial/garantia (art. 5º desistência); art. 10 adimplência das competências jan-jun/2027, vencimento fev-jul/2027, sob pena de cancelamento e restabelecimento dos créditos)",
+    "https://www.gov.br/pgfn/pt-br/servicos/perguntas-frequentes/perguntas-frequentes-perdao-do-mei (PGFN, Perguntas frequentes – Perdão do MEI: não precisa requerimento; inscritos e não inscritos em dívida ativa; não se aplica a ICMS e ISS; não há devolução de valores já pagos; manter as contribuições vincendas quitadas)",
+    "https://jornalcontabil.com.br/noticia/mei-precisa-cumprir-exigencia-para-manter-divida-perdoada-em-2027/ (Jornal Contábil, 04/12/2026: exigência de 2027, débitos ativos até 31/12/2026, sem devolução)",
+    "https://atlaspublico.com.br/noticias/receita-e-pgfn-regulamentam-perdao-de-dividas-de-meis-95901 (Atlas Público, 28/10/2026: dívidas vencidas até 13/10/2026, só a parte previdenciária, ICMS/ISS fora, exceção judicial)"
+  ],
+  "rodape": "Conteúdo educativo • Fonte: LC 238/2026 e Portaria RFB/PGFN 740/2026",
+  "abertura": {
+    "leao": true,
+    "gancho": {
+      "linha1": "MEI COM DAS ATRASADO?",
+      "destaque": "PERDÃO DO INSS",
+      "linha2": "(mas tem condição)"
+    }
+  },
+  "segmentos": [
+    {
+      "fala": "Você é MEI e tem DAS atrasado? A parte do INSS dessa dívida vai ser perdoada. Mas tem uma condição pra você não perder esse perdão.",
+      "cartela": [
+        {"t": "MEI com", "peso": "black", "tam": 76, "gap": 10},
+        {"t": "DAS atrasado?", "peso": "black", "tam": 76, "gap": 30},
+        {"caixa": "o INSS vai ser perdoado", "cor": "verde", "tam": 62},
+        {"t": "mas tem uma condição", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Pela nova lei, a contribuição do INSS do MEI que venceu até 13 de outubro de 2026 é perdoada, junto com os juros e as multas.",
+      "cartela": [
+        {"t": "INSS do MEI vencido", "peso": "black", "tam": 68, "gap": 10},
+        {"t": "até 13/10/2026", "peso": "black", "tam": 68, "gap": 30},
+        {"caixa": "perdoado", "cor": "dourado", "tam": 90},
+        {"t": "com juros e multas", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Atenção: o ICMS e o ISS que vêm no mesmo DAS ficam de fora. Esses continuam devidos.",
+      "cartela": [
+        {"t": "ICMS e ISS do DAS", "peso": "black", "tam": 72, "gap": 30},
+        {"caixa": "ficam de fora", "cor": "vermelho", "tam": 84},
+        {"t": "continuam devidos", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Não precisa pedir: a baixa é automática, a partir de 1º de janeiro de 2027. Vale até pra dívida que já foi pra dívida ativa.",
+      "cartela": [
+        {"t": "Não precisa pedir", "peso": "black", "tam": 74, "gap": 30},
+        {"caixa": "automático em 1º/01/2027", "cor": "dourado", "tam": 62},
+        {"t": "vale até na dívida ativa", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Agora, a condição: pagar em dia o INSS do MEI de janeiro a junho de 2027, que vence de fevereiro a julho. Se atrasar, o perdão é cancelado e a dívida volta.",
+      "cartela": [
+        {"t": "A condição:", "peso": "black", "tam": 76, "gap": 10},
+        {"t": "pagar em dia", "peso": "black", "tam": 76, "gap": 30},
+        {"caixa": "jan. a jun. de 2027", "cor": "branco", "tam": 72},
+        {"t": "atrasou? a dívida volta", "tam": 48, "cor": "vermelho", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Quem já pagou não recebe o dinheiro de volta. E se essa dívida está sendo discutida na Justiça, precisa desistir do processo. Aí, fale com o seu contador.",
+      "cartela": [
+        {"t": "Já pagou?", "peso": "black", "tam": 76, "gap": 10},
+        {"t": "não tem devolução", "peso": "black", "tam": 66, "gap": 30},
+        {"caixa": "processo na Justiça?", "cor": "vermelho", "tam": 66},
+        {"t": "fale com o seu contador", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Manda pra aquele amigo MEI. E segue o Mata o Leão!",
+      "cartela": [
+        {"t": "Siga o", "tam": 60, "cor": "cinza", "gap": 10},
+        {"t": "MATA O LEÃO", "peso": "black", "tam": 120, "cor": "dourado", "gap": 10},
+        {"t": "imposto sem complicação", "peso": "semi", "tam": 52, "gap": 0}
+      ]
+    }
+  ],
+  "titulo_tiktok": "MEI: perdão das dívidas do INSS",
+  "legenda": "MEI com DAS atrasado? A parte do INSS vai ser perdoada, mas tem condição 🦁\n\n📌 Contribuição do INSS do MEI vencida até 13/10/2026 é perdoada, com juros e multas (LC 238/2026 e Portaria Conjunta RFB/PGFN nº 740/2026)\n❌ ICMS e ISS do mesmo DAS ficam de fora\n✅ Automático a partir de 1º/01/2027, até para dívida ativa\n⚠️ Condição: pagar em dia o INSS do MEI de janeiro a junho de 2027 (vencimentos de fevereiro a julho). Se atrasar, o perdão é cancelado e a dívida volta\n💸 O que já foi pago não é devolvido. Dívida em discussão na Justiça exige desistir do processo: fale com o seu contador\n\nVocê tem DAS atrasado? Conta aqui 👇\n\nConteúdo educativo. Fonte: LC 238/2026 e Portaria Conjunta RFB/PGFN nº 740/2026\n\n#impostos #mei #microempreendedor #empreendedorismo #inss #mataoleao"
+}
