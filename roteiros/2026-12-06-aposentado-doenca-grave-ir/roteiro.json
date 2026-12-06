@@ -1,0 +1,205 @@
+{
+  "titulo": "Aposentado com doença grave não paga IR sobre o benefício (Lei 7.713/1988, art. 6º, XIV): aposentadoria, pensão e reforma isentas, inclusive previdência complementar; lista fechada de doenças (ex.: câncer, Parkinson, cardiopatia grave, cegueira inclusive monocular); salário de quem ainda trabalha não é isento; laudo de serviço médico oficial (União, estados, DF ou municípios); no INSS, pedido pelo Meu INSS ('Solicitar Isenção do Imposto de Renda'); IR pago nos últimos 5 anos já com a doença pode ser recuperado retificando as declarações",
+  "data": "2026-12-06",
+  "horario": "19:00",
+  "musica": "trilha-1-lofi.mp3",
+  "volume_musica": 0.28,
+  "fontes": [
+    "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/preenchimento/molestia-grave (Receita Federal: rendimentos isentos são aposentadoria, pensão, reserva/reforma e complementação de previdência complementar; rendimentos de atividade não são isentos; laudo de serviço médico oficial; data de início da isenção)",
+    "https://www.gov.br/pt-br/servicos/solicitar-isencao-do-imposto-de-renda (gov.br/INSS: serviço 'Solicitar Isenção do Imposto de Renda' no Meu INSS, para quem recebe benefício e tem doença listada na Lei 7.713/88; documentos médicos; pode haver perícia)",
+    "https://www.infomoney.com.br/minhas-financas/molestia-grave-veja-se-voce-tem-e-como-pedir-restituicao-de-imposto-de-renda-ja-pago/ (InfoMoney, 21/05/2026, com auditor da Receita: rol taxativo de doenças, laudo de serviço médico oficial da União, estados, DF ou municípios, retificação dos últimos 5 anos e restituição via PER/DCOMP)"
+  ],
+  "rodape": "Conteúdo educativo • Fonte: Receita Federal (Lei 7.713/1988)",
+  "abertura": {
+    "leao": true,
+    "gancho": {
+      "linha1": "APOSENTADO COM DOENÇA GRAVE?",
+      "destaque": "PODE TER ISENÇÃO DO IR",
+      "linha2": "(e até receber de volta)"
+    }
+  },
+  "segmentos": [
+    {
+      "fala": "Você é aposentado ou pensionista e tem uma doença grave? Talvez você nem precise pagar imposto de renda sobre o seu benefício.",
+      "cartela": [
+        {
+          "t": "Aposentado com",
+          "peso": "black",
+          "tam": 76,
+          "gap": 10
+        },
+        {
+          "t": "doença grave?",
+          "peso": "black",
+          "tam": 76,
+          "gap": 30
+        },
+        {
+          "caixa": "pode ter isenção",
+          "cor": "verde",
+          "tam": 72
+        },
+        {
+          "t": "do imposto de renda",
+          "tam": 48,
+          "cor": "cinza",
+          "gap": 0
+        }
+      ]
+    },
+    {
+      "fala": "A lei isenta a aposentadoria, a pensão e a reforma de quem tem uma doença da lista, como câncer, Parkinson, cardiopatia grave e cegueira, até de um olho só.",
+      "cartela": [
+        {
+          "t": "Aposentadoria, pensão",
+          "peso": "black",
+          "tam": 68,
+          "gap": 10
+        },
+        {
+          "t": "e reforma",
+          "peso": "black",
+          "tam": 68,
+          "gap": 30
+        },
+        {
+          "caixa": "isentas",
+          "cor": "dourado",
+          "tam": 96
+        },
+        {
+          "t": "câncer, Parkinson, cegueira…",
+          "tam": 46,
+          "cor": "cinza",
+          "gap": 0
+        }
+      ]
+    },
+    {
+      "fala": "A lista é fechada: só valem as doenças que estão na lei. E vale também pra aposentadoria da previdência complementar.",
+      "cartela": [
+        {
+          "t": "Lista fechada",
+          "peso": "black",
+          "tam": 80,
+          "gap": 30
+        },
+        {
+          "caixa": "só as doenças da lei",
+          "cor": "branco",
+          "tam": 66
+        },
+        {
+          "t": "vale na previdência complementar",
+          "tam": 44,
+          "cor": "cinza",
+          "gap": 0
+        }
+      ]
+    },
+    {
+      "fala": "Atenção: a isenção é só do benefício. Se você ainda trabalha, o salário continua pagando imposto normalmente.",
+      "cartela": [
+        {
+          "t": "Ainda trabalha?",
+          "peso": "black",
+          "tam": 80,
+          "gap": 30
+        },
+        {
+          "caixa": "salário paga IR",
+          "cor": "vermelho",
+          "tam": 80
+        },
+        {
+          "t": "a isenção é só do benefício",
+          "tam": 46,
+          "cor": "cinza",
+          "gap": 0
+        }
+      ]
+    },
+    {
+      "fala": "Precisa de laudo de serviço médico oficial, da União, do estado ou do município. No INSS, o pedido é feito pelo Meu INSS.",
+      "cartela": [
+        {
+          "t": "Laudo de serviço",
+          "peso": "black",
+          "tam": 74,
+          "gap": 10
+        },
+        {
+          "t": "médico oficial",
+          "peso": "black",
+          "tam": 74,
+          "gap": 30
+        },
+        {
+          "caixa": "pedido no Meu INSS",
+          "cor": "dourado",
+          "tam": 68
+        },
+        {
+          "t": "ou na sua fonte pagadora",
+          "tam": 46,
+          "cor": "cinza",
+          "gap": 0
+        }
+      ]
+    },
+    {
+      "fala": "E se você já tinha a doença e pagou imposto nos últimos cinco anos, dá pra retificar as declarações e pedir esse dinheiro de volta. Aí, fale com o seu contador.",
+      "cartela": [
+        {
+          "t": "Pagou nos últimos",
+          "peso": "black",
+          "tam": 74,
+          "gap": 10
+        },
+        {
+          "t": "5 anos?",
+          "peso": "black",
+          "tam": 74,
+          "gap": 30
+        },
+        {
+          "caixa": "pode pedir de volta",
+          "cor": "verde",
+          "tam": 68
+        },
+        {
+          "t": "fale com o seu contador",
+          "tam": 46,
+          "cor": "cinza",
+          "gap": 0
+        }
+      ]
+    },
+    {
+      "fala": "Manda pra quem precisa saber disso. E segue o Mata o Leão!",
+      "cartela": [
+        {
+          "t": "Siga o",
+          "tam": 60,
+          "cor": "cinza",
+          "gap": 10
+        },
+        {
+          "t": "MATA O LEÃO",
+          "peso": "black",
+          "tam": 120,
+          "cor": "dourado",
+          "gap": 10
+        },
+        {
+          "t": "imposto sem complicação",
+          "peso": "semi",
+          "tam": 52,
+          "gap": 0
+        }
+      ]
+    }
+  ],
+  "titulo_tiktok": "Aposentado com doença grave: isenção do IR",
+  "legenda": "Aposentado ou pensionista com doença grave? Você pode não pagar imposto de renda sobre o benefício 🦁\n\n📌 A Lei 7.713/1988 isenta aposentadoria, pensão e reforma (e previdência complementar) de quem tem uma das doenças da lista, como câncer, Parkinson, cardiopatia grave e cegueira, inclusive de um olho só\n📋 A lista é fechada: só valem as doenças da lei\n⚠️ Salário de quem ainda trabalha continua tributado\n🩺 Precisa de laudo de serviço médico oficial (União, estado, DF ou município). No INSS, o pedido é pelo Meu INSS: \"Solicitar Isenção do Imposto de Renda\"\n💸 Pagou IR nos últimos 5 anos já com a doença? Dá pra retificar as declarações e pedir a restituição: fale com o seu contador\n\nConhece alguém nessa situação? Manda pra essa pessoa 👇\n\nConteúdo educativo. Fonte: Receita Federal e INSS (Lei 7.713/1988, art. 6º, XIV)\n\n#impostos #impostoderenda #aposentado #inss #isencao #mataoleao"
+}
