@@ -42,6 +42,7 @@ lei ou resolução. Temas com data ficam no topo e têm prioridade na semana cer
 - [x] Terapias do autista (fono, TO, psicólogo) como despesa médica no IR — 27/10
 - [x] Isenção de IPI/IOF/ICMS/IPVA na compra de carro por pessoa com deficiência — 27/11 (fim do IPI em 31/12 + IBS/CBS zero em 2027; IOF e ICMS não abordados)
 - [x] Dependente com deficiência maior de 21 anos no IR — 20/11 (ADI 5583 do STF)
+- [x] Aposentado com doença grave: isenção do IR sobre aposentadoria/pensão (Lei 7.713/1988) — 06/12
 
 ## Mitos e dúvidas
 - [x] Lote residual do IR: saiu da malha fina, restituição cai hoje (notícia do dia) — 30/10
