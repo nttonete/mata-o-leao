@@ -35,6 +35,7 @@ lei ou resolução. Temas com data ficam no topo e têm prioridade na semana cer
 - [x] Venda de imóvel: quando não paga ganho de capital — 13/11
 - [x] Malha fina: erros mais comuns — 18/11 (3 motivos + como conferir no e-CAC)
 - [x] Despesas que abatem (saúde x educação) — 11/11
+- [x] Pensão alimentícia: quem recebe não paga IR (STF, ADI 5422), quem paga deduz com decisão judicial ou escritura — 08/12
 - [x] PGBL: aporte até o fim do ano abate até 12% da renda tributável (VGBL não) — 01/12
 
 ## Direitos da pessoa com deficiência
