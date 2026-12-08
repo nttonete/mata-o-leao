@@ -1,0 +1,87 @@
+{
+  "titulo": "Pensão alimentícia e imposto de renda: quem recebe não paga IR (STF, ADI 5422, junho/2022) e informa como rendimento isento e não tributável; quem paga deduz na declaração completa, desde que a pensão seja fixada por decisão judicial, acordo homologado na Justiça ou escritura pública; pagamento informal não abate; em regra a mesma pessoa não é dependente e alimentando na mesma declaração",
+  "data": "2026-12-08",
+  "horario": "19:00",
+  "musica": "trilha-2-pop.mp3",
+  "volume_musica": 0.5,
+  "fontes": [
+    "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=488372 (STF, 06/06/2022: ADI 5422, afastou o IR sobre alimentos e pensões alimentícias do direito de família; dedução de quem paga continua)",
+    "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/perguntas-frequentes/imposto-de-renda/dirpf/deducoes/despesa-de-pensao-alimenticia (Receita Federal: dedução da pensão fixada por decisão judicial, acordo homologado judicialmente ou escritura pública)",
+    "https://online.crcsp.org.br/portal/noticias/noticia.asp?c=9087 (CRC-SP, 30/04/2025: quem recebe informa em rendimentos isentos e não tributáveis; quem paga deduz só com processo ou escritura; dependente e alimentando ao mesmo tempo só em raríssimas situações no ano da separação)",
+    "https://www.contabeis.com.br/noticias/70270/como-declarar-pensao-alimenticia-no-imposto-de-renda-2025/ (Contábeis: dedução no modelo completo, pagamento informal não é reconhecido, mesma pessoa não é dependente e alimentando na mesma declaração)",
+    "https://diariodonordeste.verdesmares.com.br/negocios/quais-as-regras-para-declarar-pensao-alimenticia-no-imposto-de-renda-2026-1.3749902 (Diário do Nordeste, 23/03/2026: pensão é rendimento isento mas deve ser informada; pagamento sem acordo reconhecido não é dedutível)"
+  ],
+  "rodape": "Conteúdo educativo • Fonte: STF (ADI 5422) e Receita Federal",
+  "abertura": {
+    "leao": true,
+    "gancho": {
+      "linha1": "PENSÃO ALIMENTÍCIA",
+      "destaque": "PAGA IMPOSTO?",
+      "linha2": "(quem recebe e quem paga)"
+    }
+  },
+  "segmentos": [
+    {
+      "fala": "Você recebe pensão alimentícia e ainda paga imposto de renda sobre ela? Pode parar.",
+      "cartela": [
+        {"t": "Recebe pensão", "peso": "black", "tam": 80, "gap": 10},
+        {"t": "alimentícia?", "peso": "black", "tam": 80, "gap": 30},
+        {"caixa": "não paga IR", "cor": "verde", "tam": 88},
+        {"t": "decisão do STF", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Em 2022, o Supremo decidiu que a pensão alimentícia, de direito de família, não é renda de quem recebe. Então não tem imposto de renda.",
+      "cartela": [
+        {"t": "STF, 2022", "peso": "black", "tam": 90, "gap": 30},
+        {"caixa": "pensão não é renda", "cor": "dourado", "tam": 70},
+        {"t": "de quem recebe", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Mas não some da declaração: ela entra como rendimento isento e não tributável.",
+      "cartela": [
+        {"t": "Continua na", "peso": "black", "tam": 80, "gap": 10},
+        {"t": "declaração", "peso": "black", "tam": 80, "gap": 30},
+        {"caixa": "rendimento isento", "cor": "branco", "tam": 72},
+        {"t": "e não tributável", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "E quem paga a pensão? Pode deduzir o valor pago, mas só na declaração completa.",
+      "cartela": [
+        {"t": "Quem paga?", "peso": "black", "tam": 90, "gap": 30},
+        {"caixa": "pode deduzir", "cor": "verde", "tam": 84},
+        {"t": "só na declaração completa", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "A pensão tem que ser fixada pela Justiça, por acordo homologado ou por escritura pública no cartório. Pagou por fora, sem papel? Não abate.",
+      "cartela": [
+        {"t": "Justiça ou", "peso": "black", "tam": 80, "gap": 10},
+        {"t": "escritura pública", "peso": "black", "tam": 74, "gap": 30},
+        {"caixa": "por fora não abate", "cor": "vermelho", "tam": 70},
+        {"t": "pagamento sem papel não conta", "tam": 44, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "E atenção: em regra, o mesmo filho não pode ser dependente e alimentando na mesma declaração. Na dúvida, fale com o seu contador.",
+      "cartela": [
+        {"t": "Dependente", "peso": "black", "tam": 80, "gap": 10},
+        {"t": "ou alimentando", "peso": "black", "tam": 80, "gap": 30},
+        {"caixa": "não os dois", "cor": "dourado", "tam": 84},
+        {"t": "na dúvida, fale com o contador", "tam": 44, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Salva esse vídeo pra declaração de 2027 e segue o Mata o Leão!",
+      "cartela": [
+        {"t": "Siga o", "tam": 60, "cor": "cinza", "gap": 10},
+        {"t": "MATA O LEÃO", "peso": "black", "tam": 120, "cor": "dourado", "gap": 10},
+        {"t": "imposto sem complicação", "peso": "semi", "tam": 52, "gap": 0}
+      ]
+    }
+  ],
+  "titulo_tiktok": "Pensão alimentícia paga imposto de renda?",
+  "legenda": "Pensão alimentícia paga imposto de renda? Pra quem recebe, não 🦁\n\n⚖️ Em 2022 o STF (ADI 5422) decidiu que pensão alimentícia de direito de família não é renda de quem recebe: não tem IR\n📋 Mas ela continua na declaração, como rendimento isento e não tributável\n💸 Quem paga pode deduzir o valor pago na declaração completa, se a pensão for fixada por decisão judicial, acordo homologado na Justiça ou escritura pública. Pagamento por fora, sem papel, não abate\n⚠️ Em regra, o mesmo filho não pode ser dependente e alimentando na mesma declaração\n\nConhece alguém que paga ou recebe pensão? Manda pra essa pessoa 👇\n\nConteúdo educativo. Fonte: STF (ADI 5422) e Receita Federal\n\n#impostos #impostoderenda #pensaoalimenticia #receitafederal #irpf #mataoleao"
+}
