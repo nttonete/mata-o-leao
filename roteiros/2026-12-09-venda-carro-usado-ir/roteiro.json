@@ -1,0 +1,89 @@
+{
+  "titulo": "Vendi meu carro usado, paga imposto de renda? Só há imposto se vender por mais do que pagou; venda de bens da mesma natureza (ex.: automóveis e motocicletas) de até R$ 35 mil no mesmo mês tem o ganho isento (Receita Federal); acima disso, com lucro, ganho de capital a partir de 15% em DARF gerado no GCAP até o último dia útil do mês seguinte; na declaração, a venda tira o carro de Bens e Direitos e o lucro isento vai em Rendimentos Isentos e Não Tributáveis",
+  "data": "2026-12-09",
+  "horario": "19:00",
+  "musica": "trilha-1-lofi.mp3",
+  "volume_musica": 0.28,
+  "fontes": [
+    "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/ganhos-de-capital/operacoes-nao-sujeitas (Receita Federal, atualizado 28/04/2026: venda de bens da mesma natureza no mesmo mês até R$ 35.000 sem imposto, 'tais como automóveis e motocicletas'; ganho isento vai na ficha Rendimentos Isentos e Não Tributáveis)",
+    "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/perguntas-frequentes/imposto-de-renda/dirpf/pagamento/o-que-e-ganho-de (Receita Federal: programa GCAP calcula isenções e gera o DARF)",
+    "https://autopapo.com.br/noticia/como-declarar-venda-de-carro-no-imposto-de-renda-2025/ (Autopapo, 04/04/2025: venda com prejuízo não é tributada; 15%; DARF vence no último dia útil do mês seguinte à venda)",
+    "https://jornalcontabil.com.br/noticia/como-funciona-o-ganho-de-capital-na-venda-de-veiculo/ (Jornal Contábil: só paga se vender por mais do que pagou; zerar o veículo em Bens e Direitos informando comprador e valor)",
+    "https://www.contabeis.com.br/noticias/55704/irpf-saiba-como-declarar-venda-de-carro/ (Contábeis: até R$ 35 mil isento, mas informar o lucro em Rendimentos Isentos; DARF emitido no GCAP)",
+    "roteiros/2026-11-13-venda-imovel-ganho-capital (alíquota de 15% até R$ 5 milhões de ganho, Lei 13.259/2016, já confirmada em fontes oficiais)"
+  ],
+  "rodape": "Conteúdo educativo • Fonte: Receita Federal",
+  "abertura": {
+    "leao": true,
+    "gancho": {
+      "linha1": "VENDEU O CARRO?",
+      "destaque": "PAGA IMPOSTO?",
+      "linha2": "(o limite de R$ 35 mil)"
+    }
+  },
+  "segmentos": [
+    {
+      "fala": "Vendeu seu carro usado este ano? Será que o Leão quer uma parte desse dinheiro?",
+      "cartela": [
+        {"t": "Vendeu o", "peso": "black", "tam": 80, "gap": 10},
+        {"t": "carro usado?", "peso": "black", "tam": 80, "gap": 30},
+        {"caixa": "paga imposto?", "cor": "dourado", "tam": 84},
+        {"t": "imposto de renda", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Na maioria das vezes, não. Só tem imposto se você vendeu por mais do que pagou. Vendeu com prejuízo? Não paga nada.",
+      "cartela": [
+        {"t": "Vendeu por menos", "peso": "black", "tam": 76, "gap": 10},
+        {"t": "do que pagou?", "peso": "black", "tam": 76, "gap": 30},
+        {"caixa": "sem imposto", "cor": "verde", "tam": 88},
+        {"t": "imposto só sobre lucro", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "E mesmo com lucro: se a venda for de até trinta e cinco mil reais no mês, o lucro é isento.",
+      "cartela": [
+        {"t": "Teve lucro?", "peso": "black", "tam": 90, "gap": 30},
+        {"caixa": "até R$ 35 mil", "cor": "verde", "tam": 84},
+        {"t": "vendido no mês: isento", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Mas atenção: carro e moto vendidos no mesmo mês somam nesse limite, porque a Receita trata como bens da mesma natureza.",
+      "cartela": [
+        {"t": "Carro + moto", "peso": "black", "tam": 84, "gap": 10},
+        {"t": "no mesmo mês", "peso": "black", "tam": 80, "gap": 30},
+        {"caixa": "somam no limite", "cor": "vermelho", "tam": 74},
+        {"t": "bens da mesma natureza", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Passou de trinta e cinco mil e teve lucro? Aí tem imposto, a partir de quinze por cento sobre o lucro, num DARF gerado no programa GCAP, até o último dia útil do mês seguinte.",
+      "cartela": [
+        {"t": "Acima de R$ 35 mil", "peso": "black", "tam": 72, "gap": 10},
+        {"t": "e com lucro?", "peso": "black", "tam": 76, "gap": 30},
+        {"caixa": "imposto de 15%+", "cor": "dourado", "tam": 76},
+        {"t": "sobre o lucro, DARF no mês seguinte", "tam": 42, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "E, em todo caso, a venda entra na declaração do ano que vem: o carro sai dos seus bens, e o lucro isento é informado. Na dúvida, fale com o seu contador.",
+      "cartela": [
+        {"t": "Na declaração", "peso": "black", "tam": 80, "gap": 10},
+        {"t": "do ano que vem", "peso": "black", "tam": 80, "gap": 30},
+        {"caixa": "informe a venda", "cor": "branco", "tam": 76},
+        {"t": "na dúvida, fale com o contador", "tam": 44, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Salva esse vídeo e segue o Mata o Leão!",
+      "cartela": [
+        {"t": "Siga o", "tam": 60, "cor": "cinza", "gap": 10},
+        {"t": "MATA O LEÃO", "peso": "black", "tam": 120, "cor": "dourado", "gap": 10},
+        {"t": "imposto sem complicação", "peso": "semi", "tam": 52, "gap": 0}
+      ]
+    }
+  ],
+  "titulo_tiktok": "Vendeu o carro usado? Paga imposto de renda?",
+  "legenda": "Vendeu o carro usado? Na maioria das vezes o Leão não leva nada 🦁\n\n🚗 Imposto só existe se você vendeu por mais do que pagou. Vendeu com prejuízo, não paga\n✅ Venda de até R$ 35 mil no mês: o lucro é isento (carro e moto vendidos no mesmo mês somam nesse limite)\n💸 Acima de R$ 35 mil e com lucro: imposto a partir de 15% sobre o lucro, em DARF gerado no programa GCAP, até o último dia útil do mês seguinte à venda\n📋 Em todo caso, a venda entra na declaração do ano seguinte\n\nVai vender o carro? Manda pra quem também vai 👇\n\nConteúdo educativo. Fonte: Receita Federal\n\n#impostos #impostoderenda #carrousado #receitafederal #irpf #mataoleao"
+}
