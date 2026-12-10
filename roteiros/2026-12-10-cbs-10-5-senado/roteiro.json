@@ -1,0 +1,84 @@
+{
+  "titulo": "CBS de 2027 fica em 10,5%: o Senado aprovou em 9/12/2026 (CAE e plenário, votação simbólica) a alíquota de referência da CBS para 2027, abaixo dos 11,3% calculados pelo TCU; resolução vai à promulgação; CBS substitui PIS e Cofins a partir de 1º/01/2027; é alíquota de referência (cesta básica com CBS zerada, setores com redução)",
+  "data": "2026-12-10",
+  "horario": "19:00",
+  "musica": "trilha-2-pop.mp3",
+  "volume_musica": 0.5,
+  "fontes": [
+    "https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-do-senado-aprova-contribuicao-sobre-bens-e-servicos-de-10-5-para-2027 (Agência Senado, 09/12: CAE aprova 10,5% contra 11,3% do TCU; hiato de conformidade 12,5% x 15,9%; split payment; cesta básica com CBS zerada; vira resolução do Senado)",
+    "https://www.cnnbrasil.com.br/politica/senado-aprova-aliquota-de-105-para-cbs-em-2027-texto-vai-a-promulgacao/ (CNN Brasil, 09/12 19h20: plenário aprovou de forma simbólica; segue para promulgação; substitui PIS e Cofins a partir de 1º/01/2027)",
+    "https://www.cartacapital.com.br/politica/reforma-tributaria-senado-aprova-cbs-de-105-para-2027/ (Agência Brasil via CartaCapital, 09/12: votação simbólica, será promulgada pelo Congresso; abaixo dos 11,3% do TCU)",
+    "https://bpmoney.com.br/politica/senado-aprova-aliquota-referencia-cbs-105-2027/ (BPMoney, 10/12: alíquota de referência de 10,5%; substitui PIS e Cofins)",
+    "https://investnews.com.br/economia/senado-aprovacao-cbs/ (InvestNews, 09/12: abaixo dos 11,3% do TCU; hiato de conformidade; cesta básica com CBS zerada)",
+    "https://www.migalhas.com.br/quentes/470148/cae-do-senado-aprova-aliquota-de-10-5-para-cbs (Migalhas, 09/12: alíquota de referência, observadas reduções e isenções)"
+  ],
+  "rodape": "Conteúdo educativo • Fonte: Senado Federal, LC 214/2025",
+  "abertura": {
+    "leao": true,
+    "gancho": {
+      "linha1": "CBS EM 2027",
+      "destaque": "10,5%",
+      "linha2": "(o Senado bateu o martelo)"
+    }
+  },
+  "segmentos": [
+    {
+      "fala": "Saiu o número do novo imposto federal: dez e meio por cento. É a CBS de 2027. Vem entender o que isso quer dizer.",
+      "cartela": [
+        {"t": "Saiu o número", "peso": "black", "tam": 86, "gap": 30},
+        {"caixa": "CBS: 10,5%", "cor": "dourado", "tam": 110},
+        {"t": "o novo imposto federal", "tam": 52, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Nesta quarta, dia nove, o Senado aprovou a alíquota de referência da CBS pra 2027. Agora o texto vai pra promulgação.",
+      "cartela": [
+        {"t": "Senado, 9/12", "peso": "black", "tam": 92, "gap": 30},
+        {"caixa": "aprovou 10,5%", "cor": "verde", "tam": 84},
+        {"t": "agora vai pra promulgação", "tam": 50, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "A CBS substitui o PIS e a Cofins a partir de primeiro de janeiro de 2027. Ela vai estar no preço de quase tudo que você compra e vende.",
+      "cartela": [
+        {"t": "1º/jan/2027", "peso": "black", "tam": 96, "gap": 30},
+        {"caixa": "PIS + Cofins → CBS", "cor": "dourado", "tam": 72},
+        {"t": "no preço de quase tudo", "tam": 54, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "O número ficou abaixo dos onze vírgula três por cento que o TCU tinha calculado. O relator considerou que vai cair a parte do imposto que hoje deixa de ser paga, com ferramentas como o split payment.",
+      "cartela": [
+        {"t": "TCU: 11,3%", "peso": "black", "tam": 92, "gap": 30},
+        {"caixa": "Senado: 10,5%", "cor": "verde", "tam": 84},
+        {"t": "aposta em menos imposto não pago", "tam": 42, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "E atenção: esse é o número de referência. A cesta básica, por exemplo, tem CBS zerada, e alguns setores pagam menos.",
+      "cartela": [
+        {"t": "É referência", "peso": "black", "tam": 90, "gap": 30},
+        {"caixa": "cesta básica: zero", "cor": "verde", "tam": 72},
+        {"t": "alguns setores pagam menos", "tam": 50, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Tem empresa? Fala com o seu contador pra revisar os preços e a nota fiscal de 2027.",
+      "cartela": [
+        {"t": "Tem empresa?", "peso": "black", "tam": 90, "gap": 30},
+        {"caixa": "revise os preços", "cor": "vermelho", "tam": 76},
+        {"t": "fale com o seu contador", "tam": 50, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Salva esse vídeo e segue o Mata o Leão!",
+      "cartela": [
+        {"t": "Siga o", "tam": 60, "cor": "cinza", "gap": 10},
+        {"t": "MATA O LEÃO", "peso": "black", "tam": 120, "cor": "dourado", "gap": 10},
+        {"t": "imposto sem complicação", "peso": "semi", "tam": 52, "gap": 0}
+      ]
+    }
+  ],
+  "titulo_tiktok": "CBS de 2027 fica em 10,5%: o que muda",
+  "legenda": "Saiu o número: a CBS, o novo imposto federal, fica em 10,5% em 2027 🦁\n\n🏛️ O Senado aprovou a alíquota de referência em 9/12. Agora o texto vai pra promulgação\n🔄 A CBS substitui o PIS e a Cofins a partir de 1º de janeiro de 2027\n📉 Ficou abaixo dos 11,3% calculados pelo TCU em outubro\n🛒 É referência: a cesta básica tem CBS zerada e alguns setores pagam menos\n\nTem empresa? Já revisou os preços pra 2027? Conta aqui 👇\n\nConteúdo educativo • Fonte: Senado Federal, LC 214/2025\n\n#impostos #reformatributaria #cbs #pequenasempresas #empreendedor #mataoleao"
+}
