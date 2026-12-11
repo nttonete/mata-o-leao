@@ -1,0 +1,83 @@
+{
+  "titulo": "MEI pode ter até 2 empregados a partir de 1º/01/2027 (LC 238/2026, nova redação do art. 18-C da LC 123; Resolução CGSN nº 198/2026): hoje só 1; cada um recebendo exclusivamente 1 salário mínimo ou o piso da categoria; remuneração variável (gratificação, gorjeta, percentagens) descumpre o limite; afastamento legal permite contratar substituto até o fim do afastamento; empregado traz obrigações (eSocial, FGTS, contribuição previdenciária)",
+  "data": "2026-12-11",
+  "horario": "19:00",
+  "musica": "trilha-1-lofi.mp3",
+  "volume_musica": 0.28,
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/LEIS/LCP/lcp238.htm (LC 238/2026: art. 18-C da LC 123 passa a 'até 2 (dois) empregados que recebam exclusivamente 1 (um) salário mínimo' ou o piso da categoria; § 2º afastamento legal permite contratar em número equivalente até cessar o afastamento; art. 10, II: efeitos a partir de 1º/01/2027 para os demais dispositivos)",
+    "https://atlaspublico.com.br/noticias/cgsn-atualiza-regras-do-mei-na-resolucao-198-limite-de-rs-105277 (Resolução CGSN 198, DOU extra 25/11/2026: até dois empregados com salário mínimo ou piso; remuneração variável é descumprimento do limite; substituição em afastamento; efeitos 1º/01/2027)",
+    "https://www.fradema.com.br/mei-110-mil-resolucao-cgsn-198/ (26/11: a partir de 1º/01/2027 até dois empregados; gratificações, gorjetas, percentagens configuram descumprimento; obrigações eSocial e FGTS)",
+    "https://jornalcontabil.com.br/noticia/mei-novas-regras-comecam-em-janeiro/ (07/12: até 2026 apenas um empregado registrado; a partir de janeiro de 2027 até dois; FGTS e contribuições previdenciárias)",
+    "https://aciara.com.br/mei-passara-ter-teto-de-faturamento-de-110-mil-ate-dois-empregados-em-2027/ (08/12: hoje um empregado, a partir de janeiro de 2027 até dois)"
+  ],
+  "rodape": "Conteúdo educativo • Fonte: LC 238/2026, Resolução CGSN 198/2026",
+  "abertura": {
+    "leao": true,
+    "gancho": {
+      "linha1": "MEI EM 2027",
+      "destaque": "2 FUNCIONÁRIOS",
+      "linha2": "(mas tem regra)"
+    }
+  },
+  "segmentos": [
+    {
+      "fala": "MEI, presta atenção: a partir de janeiro você vai poder ter dois funcionários registrados. Mas tem regra.",
+      "cartela": [
+        {"t": "MEI, atenção", "peso": "black", "tam": 90, "gap": 30},
+        {"caixa": "2 funcionários", "cor": "dourado", "tam": 90},
+        {"t": "a partir de janeiro", "tam": 54, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Hoje o MEI só pode ter um empregado de carteira assinada. A partir de primeiro de janeiro de 2027, passam a ser até dois. Tá na Lei Complementar 238 e numa resolução do Comitê Gestor do Simples.",
+      "cartela": [
+        {"t": "Hoje: 1", "peso": "black", "tam": 96, "gap": 30},
+        {"caixa": "1º/jan/2027: até 2", "cor": "verde", "tam": 70},
+        {"t": "LC 238 e Resolução CGSN 198", "tam": 44, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "A condição: cada empregado tem que receber só um salário mínimo ou o piso da categoria.",
+      "cartela": [
+        {"t": "A condição", "peso": "black", "tam": 92, "gap": 30},
+        {"caixa": "1 salário mínimo", "cor": "dourado", "tam": 80},
+        {"t": "ou o piso da categoria", "tam": 52, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "E cuidado: pagar comissão, gorjeta ou gratificação conta como descumprimento desse limite.",
+      "cartela": [
+        {"t": "Cuidado", "peso": "black", "tam": 96, "gap": 30},
+        {"caixa": "comissão e gorjeta", "cor": "vermelho", "tam": 72},
+        {"t": "descumprem o limite", "tam": 54, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Se um empregado se afastar pela lei, você pode contratar outro no lugar enquanto durar o afastamento.",
+      "cartela": [
+        {"t": "Afastamento?", "peso": "black", "tam": 90, "gap": 30},
+        {"caixa": "pode substituir", "cor": "verde", "tam": 80},
+        {"t": "enquanto durar o afastamento", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "E lembra: funcionário tem custo, com eSocial, FGTS e INSS. Antes de contratar, faz as contas com o seu contador.",
+      "cartela": [
+        {"t": "Tem custo", "peso": "black", "tam": 92, "gap": 30},
+        {"caixa": "eSocial, FGTS, INSS", "cor": "dourado", "tam": 70},
+        {"t": "faça as contas com o contador", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Salva esse vídeo e segue o Mata o Leão!",
+      "cartela": [
+        {"t": "Siga o", "tam": 60, "cor": "cinza", "gap": 10},
+        {"t": "MATA O LEÃO", "peso": "black", "tam": 120, "cor": "dourado", "gap": 10},
+        {"t": "imposto sem complicação", "peso": "semi", "tam": 52, "gap": 0}
+      ]
+    }
+  ],
+  "titulo_tiktok": "MEI vai poder ter 2 funcionários em 2027",
+  "legenda": "MEI, a partir de janeiro você vai poder ter dois funcionários registrados 🦁\n\n👥 Hoje o MEI só pode ter 1 empregado. A partir de 1º/01/2027, até 2 (LC 238/2026 e Resolução CGSN 198)\n💰 Cada um recebendo só 1 salário mínimo ou o piso da categoria\n⚠️ Comissão, gorjeta ou gratificação contam como descumprimento do limite\n🔄 Empregado afastado pela lei? Dá pra contratar substituto enquanto durar o afastamento\n\nVocê já pensou em contratar alguém no seu MEI? Conta aqui 👇\n\nConteúdo educativo • Fonte: LC 238/2026, Resolução CGSN 198/2026\n\n#impostos #mei #microempreendedor #simplesnacional #empreendedor #mataoleao"
+}
