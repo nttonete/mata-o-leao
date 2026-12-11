@@ -18,6 +18,7 @@ lei ou resolução. Temas com data ficam no topo e têm prioridade na semana cer
 - [x] MEI na reforma tributária: o que muda e o que não muda — 03/11
 - [x] Teto do MEI: R$ 81 mil em 2026, R$ 110 mil em 2027, R$ 140 mil em 2028 (LC 238/2026) — 29/11
 - [x] MEI: perdão das dívidas do INSS vencidas até 13/10/2026 e a condição de pagar em dia jan–jun/2027 (Portaria Conjunta RFB/PGFN 740/2026) — 05/12
+- [x] MEI pode ter até 2 empregados a partir de 1º/01/2027 (LC 238/2026, Resolução CGSN 198/2026) — 11/12
 - [x] Cesta básica com alíquota zero: o que entra — 04/11
 - [x] Cashback do imposto para famílias de baixa renda — 12/11
 - [x] Imposto Seletivo ("imposto do pecado"): sobre o quê — 06/11 (alíquotas 2027 da MP 1.399/2026)
