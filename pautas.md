@@ -9,6 +9,7 @@ lei ou resolução. Temas com data ficam no topo e têm prioridade na semana cer
 - [x] 13º salário: quanto de IR e INSS sai — 01/11
 - [x] Doação ao Fundo da Criança/Idoso no ano para abater no IR — até 31/12 — 02/11
 - [x] Transação de pequeno valor da Receita (Edital 10/2026, adesão até 30/12) — 28/11
+- [x] MEI: pedido de enquadramento no Simei só em janeiro, até o último dia útil (29/01/2027); volta ao MEI não é automática — 12/12
 - [ ] Simples: nova chance de optar pelo regime regular de IBS/CBS (março, valendo a partir de julho) — fevereiro/março
 
 ## Reforma tributária
