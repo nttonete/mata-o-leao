@@ -1,0 +1,83 @@
+{
+  "titulo": "Quer virar MEI em 2027? Quem já tem CNPJ (empresário individual no Simples, inclusive quem saiu do MEI e quer voltar) pede o enquadramento no Simei só em janeiro, até o último dia útil (29/01/2027), no Portal do Simples Nacional, com conta gov.br prata ou ouro; volta não é automática; empresário individual, sem sócio, atividade permitida; pendências podem ser regularizadas até o fim de janeiro",
+  "data": "2026-12-12",
+  "horario": "19:00",
+  "musica": "trilha-2-pop.mp3",
+  "volume_musica": 0.5,
+  "fontes": [
+    "https://www.gov.br/pt-br/servicos/optar-pelo-sistema-de-recolhimento-do-mei (serviço Optar pelo Simei: 'você pode optar pelo Simei no mês de janeiro, até o último dia útil'; empresário individual optante pelo Simples; Portal do Simples, 'Solicitação de enquadramento no Simei', conta gov.br prata/ouro; regularizar pendências ou cancelar até o último dia útil de janeiro)",
+    "https://agenciagov.ebc.com.br/noticias/202609/receita-federal-tira-duvida-sobre-opcao-pelo-simei-que-permanece-com-prazo-definido-para-janeiro (Receita, 25/09/2026: 'a solicitação de opção pelo Simei deverá ser realizada em janeiro de 2027')",
+    "https://online.crcsp.org.br/portal/noticias/noticia.asp?c=11352 (CRC-SP, 25/09/2026: opção pelo Simei permanece em janeiro)",
+    "https://www.mixvale.com.br/2026/10/20/novo-teto-do-mei-de-r-110-mil-exige-pedido-de-volta-em-2027/ (quem saiu terá de solicitar a volta em janeiro de 2027; empresário individual, sem sócio, atividades permitidas, sem pendências impeditivas)",
+    "https://exattacontabilidade.com.br/blog/voltar-ser-mei-2027 ('O retorno ao MEI não é automático'; pedido pelo Portal do Simples Nacional; não deixar pendências para o último dia)"
+  ],
+  "rodape": "Conteúdo educativo • Fonte: Receita Federal / gov.br (Simei)",
+  "abertura": {
+    "leao": true,
+    "gancho": {
+      "linha1": "QUER VIRAR MEI?",
+      "destaque": "SÓ EM JANEIRO",
+      "linha2": "(até 29/01)"
+    }
+  },
+  "segmentos": [
+    {
+      "fala": "Já tem empresa e quer virar MEI em 2027? Presta atenção, porque o pedido tem data: só em janeiro.",
+      "cartela": [
+        {"t": "Quer virar MEI?", "peso": "black", "tam": 86, "gap": 30},
+        {"caixa": "só em janeiro", "cor": "dourado", "tam": 86},
+        {"t": "pra quem já tem CNPJ", "tam": 52, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Quem já tem CNPJ e quer entrar no Simei, que é o sistema de pagamento do MEI, faz o pedido em janeiro, até o último dia útil. Em 2027, isso cai em 29 de janeiro.",
+      "cartela": [
+        {"t": "Prazo", "peso": "black", "tam": 96, "gap": 30},
+        {"caixa": "até 29/01/2027", "cor": "vermelho", "tam": 80},
+        {"t": "último dia útil de janeiro", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Saiu do MEI e quer voltar, agora que o teto sobe? A volta não é automática: você também tem que pedir.",
+      "cartela": [
+        {"t": "Saiu do MEI?", "peso": "black", "tam": 90, "gap": 30},
+        {"caixa": "volta não é automática", "cor": "dourado", "tam": 64},
+        {"t": "tem que pedir em janeiro", "tam": 50, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "O pedido é no Portal do Simples Nacional, em Solicitação de enquadramento no Simei, com conta gov.br prata ou ouro.",
+      "cartela": [
+        {"t": "Onde pedir", "peso": "black", "tam": 92, "gap": 30},
+        {"caixa": "Portal do Simples", "cor": "verde", "tam": 76},
+        {"t": "conta gov.br prata ou ouro", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Regra básica: ser empresário individual, sem sócio, com atividade permitida pro MEI.",
+      "cartela": [
+        {"t": "Regra básica", "peso": "black", "tam": 90, "gap": 30},
+        {"caixa": "sem sócio", "cor": "dourado", "tam": 86},
+        {"t": "e atividade permitida", "tam": 52, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Tem pendência? Dá pra regularizar até o fim de janeiro, mas não deixa pra última hora. E confere com o seu contador se o seu faturamento cabe.",
+      "cartela": [
+        {"t": "Tem pendência?", "peso": "black", "tam": 88, "gap": 30},
+        {"caixa": "resolve antes", "cor": "vermelho", "tam": 84},
+        {"t": "e confira o faturamento com o contador", "tam": 40, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Salva esse vídeo e segue o Mata o Leão!",
+      "cartela": [
+        {"t": "Siga o", "tam": 60, "cor": "cinza", "gap": 10},
+        {"t": "MATA O LEÃO", "peso": "black", "tam": 120, "cor": "dourado", "gap": 10},
+        {"t": "imposto sem complicação", "peso": "semi", "tam": 52, "gap": 0}
+      ]
+    }
+  ],
+  "titulo_tiktok": "Virar MEI em 2027: pedido só em janeiro",
+  "legenda": "Já tem CNPJ e quer virar MEI em 2027? O pedido tem data 🦁\n\n📅 Entrada no Simei: só em janeiro, até o último dia útil (29/01/2027)\n🔁 Saiu do MEI e quer voltar? Não é automático, tem que pedir\n💻 Onde: Portal do Simples Nacional, em \"Solicitação de enquadramento no Simei\", com gov.br prata ou ouro\n⚠️ Tem pendência? Regulariza antes, não deixa pra última hora\n\nVocê pensa em voltar pro MEI? Conta aqui 👇\n\nConteúdo educativo • Fonte: Receita Federal / gov.br (Simei)\n\n#impostos #mei #simei #simplesnacional #empreendedor #mataoleao"
+}
