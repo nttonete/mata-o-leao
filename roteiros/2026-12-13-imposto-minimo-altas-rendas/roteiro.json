@@ -1,0 +1,83 @@
+{
+  "titulo": "Imposto mínimo das altas rendas (Lei 15.270/2025): vale pra renda de 2026, na declaração de 2027; soma de todos os rendimentos do ano acima de R$ 600 mil, inclusive isentos e dividendos; alíquota sobe de 0 até 10% (a partir de R$ 1,2 milhão); desconta o IR já pago (FAQ da Fazenda: pagou 8% em R$ 1,2 mi, completa 2%); poupança, LCI, LCA e indenizações ficam de fora; retenção mensal de 10% sobre dividendos acima de R$ 50 mil e redutor do art. 16-B entram na conta; fale com o contador",
+  "data": "2026-12-13",
+  "horario": "19:00",
+  "musica": "trilha-1-lofi.mp3",
+  "volume_musica": 0.28,
+  "fontes": [
+    "https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm (Lei 15.270/2025, art. 16-A: 'A partir do exercício de 2027, ano-calendário de 2026'; soma de todos os rendimentos 'superior a R$ 600.000,00', 'inclusive os tributados de forma exclusiva ou definitiva e os isentos'; 'Alíquota % = (REND/60.000) - 10'; 10% a partir de R$ 1.200.000,00; exclusões: poupança, LCI, LCA, indenizações etc.; deduz o IRPF devido, o retido exclusivamente na fonte e o redutor do art. 16-B; art. 6-A: retenção de 10% sobre dividendos acima de R$ 50 mil no mês)",
+    "https://www.gov.br/fazenda/pt-br/acesso-a-informacao/FAQAmpliaodaIsenodoImpostodeRendaetributaomnimadasaltasrendas.docx.pdf (Ministério da Fazenda: 'só começa a ser aplicada para rendimentos acima de R$ 600 mil por ano'; 'O imposto mínimo considera o que já foi pago'; 'com R$ 1,2 milhão anuais, pagou 8% de IR, terá que pagar apenas mais 2%'; exclui poupança e indenizações)",
+    "https://www.migalhas.com.br/depeso/446807/novo-regime-de-tributacao-minima-para-altas-rendas ('a partir do exercício de 2027 (ano-calendário de 2026)'; 'todos os rendimentos recebidos no ano, inclusive os tributados exclusivamente na fonte e os isentos'; exclusões: poupança, LCI, LCA, indenizações; dedução do IRPF devido e do redutor do art. 16-B)",
+    "https://online.crcsp.org.br/portal/noticias/noticia.asp?c=10211 (CRC-SP: dividendos passam a compor a base da tributação mínima; retenção de 10% ajustada na declaração anual)",
+    "https://crcmg.org.br/noticias/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos/ (CRC-MG: acima de R$ 600 mil, chega a 10% em R$ 1,2 milhão; Receita em consulta pública da regulamentação)"
+  ],
+  "rodape": "Conteúdo educativo • Fonte: Lei 15.270/2025 / Ministério da Fazenda",
+  "abertura": {
+    "leao": true,
+    "gancho": {
+      "linha1": "GANHA + DE 600 MIL?",
+      "destaque": "IMPOSTO MÍNIMO",
+      "linha2": "(conta em 2027)"
+    }
+  },
+  "segmentos": [
+    {
+      "fala": "Ganha mais de seiscentos mil reais por ano? Então presta atenção, porque em 2027 chega a conta do imposto mínimo das altas rendas.",
+      "cartela": [
+        {"t": "Mais de R$ 600 mil/ano?", "peso": "black", "tam": 72, "gap": 30},
+        {"caixa": "imposto mínimo", "cor": "dourado", "tam": 84},
+        {"t": "a conta chega em 2027", "tam": 52, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Ele vale pra renda de 2026, na declaração de 2027. Entra na soma tudo o que você recebeu no ano, inclusive rendimento isento e dividendos.",
+      "cartela": [
+        {"t": "Renda de 2026", "peso": "black", "tam": 90, "gap": 30},
+        {"caixa": "soma tudo", "cor": "vermelho", "tam": 86},
+        {"t": "inclusive isento e dividendos", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "A alíquota começa em zero nos seiscentos mil e sobe aos poucos até dez por cento, que vale a partir de um milhão e duzentos mil reais.",
+      "cartela": [
+        {"t": "Alíquota", "peso": "black", "tam": 96, "gap": 30},
+        {"caixa": "de 0% até 10%", "cor": "dourado", "tam": 84},
+        {"t": "10% a partir de R$ 1,2 milhão", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Mas não são dez por cento a mais. O imposto que você já pagou é descontado. Ganhou um milhão e duzentos mil e já pagou oito por cento? Completa só dois.",
+      "cartela": [
+        {"t": "Não é 10% a mais", "peso": "black", "tam": 80, "gap": 30},
+        {"caixa": "desconta o que já pagou", "cor": "verde", "tam": 62},
+        {"t": "pagou 8%? completa só 2%", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Fica de fora da conta, por exemplo, poupança, LCI, LCA e indenizações.",
+      "cartela": [
+        {"t": "Fica de fora", "peso": "black", "tam": 90, "gap": 30},
+        {"caixa": "poupança, LCI e LCA", "cor": "verde", "tam": 70},
+        {"t": "e indenizações, entre outros", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Tira dividendo alto da sua empresa? Tem retenção na fonte e um redutor pra quando a empresa já pagou muito imposto. Conversa com o seu contador antes de fechar o ano.",
+      "cartela": [
+        {"t": "Tira dividendo alto?", "peso": "black", "tam": 80, "gap": 30},
+        {"caixa": "fale com o contador", "cor": "vermelho", "tam": 70},
+        {"t": "retenção e redutor entram na conta", "tam": 42, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Salva esse vídeo e segue o Mata o Leão!",
+      "cartela": [
+        {"t": "Siga o", "tam": 60, "cor": "cinza", "gap": 10},
+        {"t": "MATA O LEÃO", "peso": "black", "tam": 120, "cor": "dourado", "gap": 10},
+        {"t": "imposto sem complicação", "peso": "semi", "tam": 52, "gap": 0}
+      ]
+    }
+  ],
+  "titulo_tiktok": "Imposto mínimo: quem ganha +R$ 600 mil/ano",
+  "legenda": "Ganha mais de R$ 600 mil por ano? Em 2027 chega a conta do imposto mínimo 🦁\n\n📅 Vale pra renda de 2026, na declaração de 2027\n➕ Soma tudo o que você recebeu no ano, inclusive isentos e dividendos\n📈 Alíquota sobe de 0% até 10% (cheia a partir de R$ 1,2 milhão)\n✅ Não é 10% a mais: o IR que você já pagou é descontado\n🚫 Poupança, LCI, LCA e indenizações ficam de fora\n\nTira dividendo da sua empresa? Fale com seu contador antes de fechar o ano 👇\n\nConteúdo educativo • Fonte: Lei 15.270/2025 / Ministério da Fazenda\n\n#impostos #impostoderenda #dividendos #altarenda #reformadoir #mataoleao"
+}
