@@ -30,7 +30,7 @@ lei ou resolução. Temas com data ficam no topo e têm prioridade na semana cer
 ## Imposto de Renda
 - [x] Isenção até R$ 5 mil: quem ganha e como aparece no contracheque — 27/10
 - [x] Faixa de transição até R$ 7.350 — 05/11
-- [ ] Imposto mínimo para renda acima de R$ 600 mil/ano
+- [x] Imposto mínimo para renda acima de R$ 600 mil/ano — 13/12 (Lei 15.270/2025: renda de 2026, até 10%, desconta o IR já pago)
 - [x] Dividendos: o que mudou na tributação — 14/11 (retenção de 10% acima de R$ 50 mil/mês)
 - [x] Carnê-leão: autônomo que recebe de pessoa física — 09/11
 - [x] Aluguel recebido: como declarar — 19/11 (juros do financiamento não abatem, SC Cosit 212/2026)
