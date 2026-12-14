@@ -1,0 +1,86 @@
+{
+  "titulo": "Prazos de dezembro com datas trocadas (agenda da Receita, ADE Corat 95/2026): DAS do Simples e DAS-MEI de novembro vencem segunda 21/12 (dia 20 é domingo, vai pro dia útil seguinte); INSS da folha e FGTS de novembro antecipam pra sexta 18/12; 2ª parcela do 13º até 20/12, mais seguro pagar até 18/12; carnê-leão de novembro vence 30/12; atraso tem multa e juros",
+  "data": "2026-12-14",
+  "horario": "19:00",
+  "musica": "trilha-2-pop.mp3",
+  "volume_musica": 0.5,
+  "fontes": [
+    "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-21-12-2026 (Receita, agenda tributária: dia 21/12/2026 – DAS/PGDAS-D do Simples Nacional, período de apuração novembro/2026)",
+    "https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/agenda/agenda.aspx (Portal do Simples: 'Quando não houver expediente bancário no dia 20, o DAS deverá ser pago até o dia útil imediatamente posterior')",
+    "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/manual-e-documentacao-tecnica-old/manual-do-orientacao-do-fgts-digital-versao-1-32-03-10-2025.pdf (MTE, manual do FGTS Digital: FGTS mensal até o dia 20 do mês seguinte, antecipado para o dia útil anterior; ex.: competência março/2024 'vencimento até o dia 19/04/2024 (sexta-feira)')",
+    "https://carmelitas.com.br/2026/12/01/agenda-tributaria-dezembro-2026/ (21/12: DAS do Simples, DAS-MEI e PGDAS-D de novembro; 18/12: contribuições previdenciárias da folha e FGTS mensal de novembro; 30/12: carnê-leão e ganho de capital de novembro; ADE Corat nº 95, de 26/11/2026)",
+    "https://www.diaadiatributario.com.br/receita-federal-disponibiliza-agenda-tributaria-de-dezembro-com-prazos-do-simples-pis-cofins-e-dctfweb/ (21/12: DAS do Simples Nacional, novembro/2026; ADE Corat nº 95)",
+    "https://www.grupofiscoplan.com.br/agenda-tributaria-de-dezembro-de-2026/ (18/12: contribuições previdenciárias de novembro; 21/12: DAS; 30/12: carnê-leão; 2ª parcela do 13º: limite legal 20/12, domingo, antecipar para 18/12)",
+    "https://gazetamercantil.com/calendario-tributario-dezembro-2026 (dia 20 é domingo: folha antecipada para 18/12; DAS e DAS-MEI transferidos para 21/12; carnê-leão 30/12)",
+    "https://razonet.com.br/contabilidade-digital/fim-de-ano-na-empresa-do-simples-nacional-checklist-com-os-prazos-de-novembro-a-janeiro (DAS de novembro 21/12 porque o dia 20 cai num domingo; 2ª parcela do 13º até 20/12, antecipar para sexta 18/12)"
+  ],
+  "rodape": "Conteúdo educativo • Fonte: Receita Federal / FGTS Digital",
+  "abertura": {
+    "leao": true,
+    "gancho": {
+      "linha1": "DEZEMBRO TEM",
+      "destaque": "DATA TROCADA",
+      "linha2": "(anota os prazos)"
+    }
+  },
+  "segmentos": [
+    {
+      "fala": "Dezembro tem imposto com data trocada. Tem empresa ou é MEI? Anota aí essas datas.",
+      "cartela": [
+        {"t": "Prazos de dezembro", "peso": "black", "tam": 80, "gap": 30},
+        {"caixa": "datas trocadas", "cor": "dourado", "tam": 84},
+        {"t": "anota aí", "tam": 52, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "O DAS do Simples e o DAS do MEI de novembro venceriam no dia vinte. Só que o dia vinte é domingo, então o prazo vai pra segunda, dia vinte e um.",
+      "cartela": [
+        {"t": "DAS do Simples e do MEI", "peso": "black", "tam": 66, "gap": 30},
+        {"caixa": "segunda, 21/12", "cor": "verde", "tam": 84},
+        {"t": "dia 20 é domingo", "tam": 50, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Agora, quem tem funcionário precisa correr: o INSS da folha e o FGTS de novembro vencem antes, na sexta, dia dezoito.",
+      "cartela": [
+        {"t": "Tem funcionário?", "peso": "black", "tam": 80, "gap": 30},
+        {"caixa": "sexta, 18/12", "cor": "vermelho", "tam": 84},
+        {"t": "INSS da folha e FGTS", "tam": 50, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "A segunda parcela do décimo terceiro vai até o dia vinte. Como é domingo, o mais seguro é pagar até sexta, dia dezoito.",
+      "cartela": [
+        {"t": "2ª parcela do 13º", "peso": "black", "tam": 80, "gap": 30},
+        {"caixa": "pague até 18/12", "cor": "dourado", "tam": 80},
+        {"t": "prazo é dia 20, um domingo", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Recebe de pessoa física e paga carnê-leão? O de novembro vence no dia trinta de dezembro.",
+      "cartela": [
+        {"t": "Carnê-leão", "peso": "black", "tam": 96, "gap": 30},
+        {"caixa": "quarta, 30/12", "cor": "verde", "tam": 84},
+        {"t": "o de novembro", "tam": 50, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Atrasou, tem multa e juros. Então não deixa pra última hora, e confere tudo com o seu contador.",
+      "cartela": [
+        {"t": "Atrasou?", "peso": "black", "tam": 96, "gap": 30},
+        {"caixa": "multa e juros", "cor": "vermelho", "tam": 84},
+        {"t": "confira com seu contador", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Salva esse vídeo e segue o Mata o Leão!",
+      "cartela": [
+        {"t": "Siga o", "tam": 60, "cor": "cinza", "gap": 10},
+        {"t": "MATA O LEÃO", "peso": "black", "tam": 120, "cor": "dourado", "gap": 10},
+        {"t": "imposto sem complicação", "peso": "semi", "tam": 52, "gap": 0}
+      ]
+    }
+  ],
+  "titulo_tiktok": "Prazos de dezembro: DAS, FGTS e 13º",
+  "legenda": "Dezembro tem imposto com data trocada 🦁 Anota aí:\n\n📅 DAS do Simples e do MEI (novembro): segunda, 21/12 (dia 20 é domingo)\n👷 INSS da folha e FGTS de novembro: sexta, 18/12\n💰 2ª parcela do 13º: prazo é dia 20, o mais seguro é pagar até 18/12\n🧾 Carnê-leão de novembro: 30/12\n\nAtrasou, tem multa e juros. Marca aqui quem tem empresa e precisa lembrar 👇\n\nConteúdo educativo • Fonte: Receita Federal / FGTS Digital\n\n#impostos #mei #simplesnacional #das #fgts #13salario #mataoleao"
+}
