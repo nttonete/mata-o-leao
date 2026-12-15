@@ -1,0 +1,84 @@
+{
+  "titulo": "MEI levou multa por declaração atrasada ou com erro? Multa de obrigação acessória de valor fixo ou mínimo tem redução de 90% para o MEI (LC 123/2006, art. 38-B; repetido na Res. CGSN 190/2026, art. 98-A da Res. CGSN 140); condição: pagar em até 30 dias da notificação; não vale com fraude, resistência ou embaraço à fiscalização; desconto é na multa da obrigação acessória, não no imposto (DAS); ME/EPP também têm redução (percentual diverge entre lei e resolução, fica com o contador)",
+  "data": "2026-12-15",
+  "horario": "19:00",
+  "musica": "trilha-1-lofi.mp3",
+  "volume_musica": 0.28,
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/leis/LCP/Lcp123.htm (LC 123/2006, art. 38-B, incluído pela LC 147/2014: redução de '90% (noventa por cento) para os MEI' nas multas de obrigações acessórias 'quando em valor fixo ou mínimo'; não se aplica em fraude, resistência ou embaraço à fiscalização, nem na 'ausência de pagamento da multa no prazo de 30 (trinta) dias após a notificação'; ME/EPP: 50%)",
+    "https://juridico.ai/leis/simples-nacional/art-38-b/ (texto compilado do art. 38-B, idêntico ao Planalto)",
+    "https://www.normaslegais.com.br/legislacao/Resolucao-cgsn-190-2026.htm (Res. CGSN 190/2026, DOU 10/08/2026: art. 98-A da Res. CGSN 140 — 90% MEI, 60% ME/EPP, mesmas exclusões, pagamento em 30 dias da notificação; efeitos a partir de 1º/01/2027; art. 40-A §5º cita DASN-Simei como obrigação acessória)",
+    "https://www.reformatributaria.com/documentos-fiscais/simples-nacional-e-mei-podem-ter-descontos-de-ate-90-em-multas/ (13/08/2026: 90% MEI e 60% ME/EPP em multas de valor fixo ou mínimo; perde o benefício sem pagamento em 30 dias)",
+    "https://investnews.com.br/negocios/multa-do-simples-desconto/ (08/09/2026: não abrange multa por não pagar tributo, não reduz imposto nem juros)",
+    "https://oset.com.br/desconto-multas-simples-nacional-mei-cgsn-190/ (90% MEI; 30 dias após a notificação; fora sonegação, fraude etc.)"
+  ],
+  "rodape": "Conteúdo educativo • Fonte: LC 123/2006, art. 38-B",
+  "abertura": {
+    "leao": true,
+    "gancho": {
+      "linha1": "MULTA DO MEI",
+      "destaque": "90% MENOR",
+      "linha2": "(tem condição)"
+    }
+  },
+  "segmentos": [
+    {
+      "fala": "MEI, levou multa por entregar declaração atrasada? Calma, essa multa pode ficar noventa por cento menor.",
+      "cartela": [
+        {"t": "Levou multa?", "peso": "black", "tam": 96, "gap": 30},
+        {"caixa": "90% de desconto", "cor": "dourado", "tam": 80},
+        {"t": "pro MEI", "tam": 52, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Tá na lei do Simples: multa de obrigação acessória do MEI, tipo declaração entregue atrasada ou com erro, tem redução de noventa por cento.",
+      "cartela": [
+        {"t": "Declaração atrasada", "peso": "black", "tam": 74, "gap": 30},
+        {"caixa": "ou com erro", "cor": "vermelho", "tam": 84},
+        {"t": "LC 123, art. 38-B", "tam": 50, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Mas tem condição: vale pra multa de valor fixo ou mínimo, e você precisa pagar em até trinta dias depois da notificação. Passou disso, perde o desconto.",
+      "cartela": [
+        {"t": "A condição", "peso": "black", "tam": 90, "gap": 30},
+        {"caixa": "pagar em 30 dias", "cor": "verde", "tam": 80},
+        {"t": "contados da notificação", "tam": 50, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "E não vale se tiver fraude, ou se a empresa atrapalhar a fiscalização.",
+      "cartela": [
+        {"t": "Não vale com", "peso": "black", "tam": 86, "gap": 30},
+        {"caixa": "fraude", "cor": "vermelho", "tam": 90},
+        {"t": "ou embaraço à fiscalização", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Atenção: o desconto é na multa da declaração, não no imposto. DAS atrasado não entra nessa regra.",
+      "cartela": [
+        {"t": "Só na multa", "peso": "black", "tam": 90, "gap": 30},
+        {"caixa": "não no imposto", "cor": "dourado", "tam": 82},
+        {"t": "DAS atrasado fica de fora", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Microempresa e empresa de pequeno porte do Simples também têm redução, mas menor. Confere o seu caso com o contador.",
+      "cartela": [
+        {"t": "ME e EPP do Simples", "peso": "black", "tam": 72, "gap": 30},
+        {"caixa": "desconto menor", "cor": "verde", "tam": 82},
+        {"t": "confira com seu contador", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Manda pra aquele amigo MEI e segue o Mata o Leão!",
+      "cartela": [
+        {"t": "Siga o", "tam": 60, "cor": "cinza", "gap": 10},
+        {"t": "MATA O LEÃO", "peso": "black", "tam": 120, "cor": "dourado", "gap": 10},
+        {"t": "imposto sem complicação", "peso": "semi", "tam": 52, "gap": 0}
+      ]
+    }
+  ],
+  "titulo_tiktok": "Multa do MEI pode cair 90%",
+  "legenda": "MEI levou multa por declaração atrasada ou com erro? Ela pode ficar 90% menor 🦁\n\n📜 Lei do Simples (LC 123, art. 38-B): multa de obrigação acessória de valor fixo ou mínimo tem redução de 90% pro MEI\n⏱️ Condição: pagar em até 30 dias depois da notificação\n🚫 Não vale com fraude ou embaraço à fiscalização\n💡 O desconto é na multa, não no imposto: DAS atrasado fica de fora\n\nME e EPP do Simples também têm redução (menor). Confira seu caso com o contador. Já levou multa da Receita? Conta aqui 👇\n\nConteúdo educativo • Fonte: LC 123/2006, art. 38-B\n\n#impostos #mei #simplesnacional #multa #receitafederal #empreendedor #mataoleao"
+}
