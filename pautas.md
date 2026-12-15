@@ -55,3 +55,4 @@ lei ou resolução. Temas com data ficam no topo e têm prioridade na semana cer
 - [x] Recebi herança: paga imposto? — 24/11 (ITCMD + ganho de capital pelo espólio)
 - [x] Vendi meu carro usado: paga imposto? (só com lucro; até R$ 35 mil/mês isento; acima, 15%+ via GCAP) — 09/12
 - [x] Mega da Virada: quanto o Leão leva do prêmio e como fica o bolão — 02/12 (30% na fonte, P&R IRPF 2026 perguntas 316/317)
+- [x] MEI levou multa por declaração atrasada? Redução de 90% pagando em 30 dias da notificação (LC 123, art. 38-B) — 15/12
