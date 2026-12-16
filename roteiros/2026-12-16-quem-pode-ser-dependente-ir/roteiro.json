@@ -1,0 +1,83 @@
+{
+  "titulo": "Quem pode ser dependente no IR (Lei 9.250/1995, art. 35): cada dependente abate R$ 2.275,08 por ano da base de cálculo (art. 8º, II, c, valor desde 2015); cônjuge ou companheiro (filho em comum ou mais de 5 anos juntos); filho/enteado até 21, ou até 24 em faculdade/escola técnica, qualquer idade se incapaz para o trabalho; pais, avós e bisavós com renda até o limite de isenção; todo dependente precisa de CPF e a renda dele entra na declaração do titular; mesmo dependente não pode ser deduzido por dois contribuintes (art. 35, §4º)",
+  "data": "2026-12-16",
+  "horario": "19:00",
+  "musica": "trilha-2-pop.mp3",
+  "volume_musica": 0.5,
+  "fontes": [
+    "https://www.normasbrasil.com.br/norma/lei-9250-1995_83690.html (Lei 9.250/1995, art. 35: cônjuge; companheiro com mais de 5 anos ou com filho; filho/enteado até 21 ou qualquer idade se incapacitado; §1º até 24 se em ensino superior ou escola técnica; VI pais, avós e bisavós sem rendimentos acima do limite de isenção; §2º dependentes comuns por qualquer um dos cônjuges; §4º 'É vedada a dedução concomitante do montante referente a um mesmo dependente ... por mais de um contribuinte'; art. 8º, II, c, item 9: 'R$ 2.275,08 ... a partir do ano-calendário de 2015')",
+    "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirpf/pr-irpf-2023 (Receita, P&R IRPF 2023: 'esse valor está fixado em R$ 2.275,08 por dependente'; dependentes inscritos no CPF)",
+    "https://borainvestir.b3.com.br/noticias/imposto-de-renda/imposto-de-renda-2026-quem-pode-ser-declarado-como-dependente/ (B3, 31/03/2026: lista de dependentes, 21/24 anos, R$ 2.275,08, todos precisam de CPF, informar todos os rendimentos do dependente)",
+    "https://www.contabeis.com.br/noticias/76356/dependente-no-ir-2026-pode-ampliar-deducao-e-restituicao/ (Contábeis, 24/04/2026: R$ 2.275,08 mantido; CPF obrigatório; rendimentos do dependente na declaração do titular; mesmo dependente não pode constar em duas declarações, como pai e mãe)",
+    "https://timesbrasil.com.br/minhas-financas/imposto-de-renda/imposto-de-renda-2026-quem-pode-ser-considerado-dependente/ (Times Brasil, 23/03/2026: R$ 189,59/mês, R$ 2.275,08/ano; guarda compartilhada: mesmo dependente não pode aparecer em duas declarações)"
+  ],
+  "rodape": "Conteúdo educativo • Fonte: Lei 9.250/1995, art. 35",
+  "abertura": {
+    "leao": true,
+    "gancho": {
+      "linha1": "QUEM PODE SER",
+      "destaque": "DEPENDENTE",
+      "linha2": "no Imposto de Renda?"
+    }
+  },
+  "segmentos": [
+    {
+      "fala": "Cada dependente no Imposto de Renda abate dois mil, duzentos e setenta e cinco reais por ano da base do imposto. Mas não é qualquer um que pode entrar.",
+      "cartela": [
+        {"t": "Cada dependente abate", "peso": "black", "tam": 70, "gap": 30},
+        {"caixa": "R$ 2.275,08", "cor": "dourado", "tam": 92},
+        {"t": "por ano, da base do IR", "tam": 50, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Pode ser dependente o cônjuge, ou o companheiro com quem você tem filho ou vive junto há mais de cinco anos.",
+      "cartela": [
+        {"t": "Cônjuge ou", "peso": "black", "tam": 90, "gap": 30},
+        {"caixa": "companheiro", "cor": "verde", "tam": 88},
+        {"t": "com filho ou + de 5 anos juntos", "tam": 44, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Filho ou enteado até vinte e um anos. Se estiver na faculdade ou em escola técnica, até vinte e quatro. E em qualquer idade, se não puder trabalhar por incapacidade física ou mental.",
+      "cartela": [
+        {"t": "Filho ou enteado", "peso": "black", "tam": 80, "gap": 30},
+        {"caixa": "até 21 anos", "cor": "dourado", "tam": 86},
+        {"t": "até 24 se estiver estudando", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Pais, avós e bisavós também podem, desde que a renda deles fique dentro do limite de isenção.",
+      "cartela": [
+        {"t": "Pais e avós", "peso": "black", "tam": 90, "gap": 30},
+        {"caixa": "também podem", "cor": "verde", "tam": 84},
+        {"t": "com renda até o limite de isenção", "tam": 42, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Atenção: todo dependente precisa ter CPF, e a renda dele entra na sua declaração junto com a sua.",
+      "cartela": [
+        {"t": "Todo dependente", "peso": "black", "tam": 82, "gap": 30},
+        {"caixa": "precisa de CPF", "cor": "vermelho", "tam": 82},
+        {"t": "e a renda dele entra na sua", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "E o mesmo dependente não pode aparecer em duas declarações, tipo na do pai e na da mãe. Combinem quem declara. Na dúvida, fale com seu contador.",
+      "cartela": [
+        {"t": "Um dependente", "peso": "black", "tam": 86, "gap": 30},
+        {"caixa": "só uma declaração", "cor": "vermelho", "tam": 76},
+        {"t": "na dúvida, fale com seu contador", "tam": 44, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Manda pra quem declara com a família e segue o Mata o Leão!",
+      "cartela": [
+        {"t": "Siga o", "tam": 60, "cor": "cinza", "gap": 10},
+        {"t": "MATA O LEÃO", "peso": "black", "tam": 120, "cor": "dourado", "gap": 10},
+        {"t": "imposto sem complicação", "peso": "semi", "tam": 52, "gap": 0}
+      ]
+    }
+  ],
+  "titulo_tiktok": "Quem pode ser dependente no IR",
+  "legenda": "Quem pode ser seu dependente no Imposto de Renda? 🦁\n\n💰 Cada dependente abate R$ 2.275,08 por ano da base do imposto (Lei 9.250/1995)\n👨‍👩‍👧 Pode: cônjuge ou companheiro (com filho ou + de 5 anos juntos), filho ou enteado até 21 anos (até 24 se estiver na faculdade ou escola técnica, qualquer idade se incapaz para o trabalho), pais e avós com renda até o limite de isenção\n🪪 Todo dependente precisa de CPF, e a renda dele entra na sua declaração\n🚫 O mesmo dependente não pode estar em duas declarações\n\nNa dúvida sobre o seu caso, fale com seu contador. Quantos dependentes você declara? Conta aqui 👇\n\nConteúdo educativo • Fonte: Lei 9.250/1995, art. 35\n\n#impostos #impostoderenda #irpf #dependentes #receitafederal #mataoleao"
+}
