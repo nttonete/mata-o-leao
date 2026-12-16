@@ -40,6 +40,7 @@ lei ou resolução. Temas com data ficam no topo e têm prioridade na semana cer
 - [x] Despesas que abatem (saúde x educação) — 11/11
 - [x] Pensão alimentícia: quem recebe não paga IR (STF, ADI 5422), quem paga deduz com decisão judicial ou escritura — 08/12
 - [x] PGBL: aporte até o fim do ano abate até 12% da renda tributável (VGBL não) — 01/12
+- [x] Quem pode ser dependente no IR: cônjuge/companheiro, filho até 21 (24 estudando), pais com renda até a isenção; R$ 2.275,08 por dependente; CPF; não vale em duas declarações (Lei 9.250, art. 35) — 16/12
 
 ## Direitos da pessoa com deficiência
 - [x] Escola de filho autista abatida inteira no IR como despesa médica (Tema 324 TNU) — 26/10
