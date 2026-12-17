@@ -1,0 +1,83 @@
+{
+  "titulo": "Ganhou em bet? Imposto de renda sobre prêmios de apostas de quota fixa (Lei 14.790/2023): apuração anual do prêmio líquido (ganhos menos perdas, separado por natureza: esportiva, jogos on-line, fantasy); 15% só sobre a parte que passar da primeira faixa da tabela anual (R$ 28.467,20 em 2025); não vem descontado, o apostador paga por DARF até o último dia útil de abril do ano seguinte (antes do prazo da declaração); aplicativo da Receita faz a conta; saldo na conta da bet em 31/12 vai para Bens e Direitos",
+  "data": "2026-12-17",
+  "horario": "19:00",
+  "musica": "trilha-1-lofi.mp3",
+  "volume_musica": 0.28,
+  "fontes": [
+    "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/manual-irpf-aposta-de-quota-fixa-e-fantasy-sport/manual-do-aplicativo.pdf (Receita Federal, manual do aplicativo de apuração: 'A alíquota de 15% incidirá exclusivamente sobre a parcela do prêmio líquido anual que exceder' a faixa; 'Para o ano-calendário de 2025, esse limite é de R$ 28.467,20'; resultado líquido = ganhos menos perdas, por natureza de aposta; 'o contribuinte deverá emitir o Documento de Arrecadação de Receitas Federais (Darf)'; 'O pagamento do Darf deverá ser efetuado até o último dia útil de abril (30/04/2026)')",
+    "https://borainvestir.b3.com.br/noticias/imposto-de-renda/ir-2026-premio-de-bets-precisa-ser-declarado-entenda-regra-e-saiba-como-calcular-imposto/ (B3 Bora Investir, 04/03/2026: 15% sobre a parcela do prêmio líquido anual que exceder R$ 28.467,20; aplicativo da Receita)",
+    "https://www.infomoney.com.br/minhas-financas/ganhos-liquidos-e-saldo-na-conta-veja-como-declarar-bets-no-imposto-de-renda/ (InfoMoney, 30/03/2026: imposto recolhido pelo contribuinte, pagamento até o último dia útil de abril, antes do fim do prazo da declaração; saldos nas plataformas em Bens e Direitos, grupo 06, código 02)",
+    "https://www.contabeis.com.br/noticias/76931/ir-2026-como-declarar-bets-e-premios-de-loteria/ (Contábeis, 21/05/2026: 15% sobre o ganho líquido anual que exceder R$ 28.467,20; perdas do ano abatidas dos ganhos)",
+    "https://exame.com/invest/minhas-financas/imposto-de-renda-2026-lucro-com-apostas-online-precisa-ser-declarado/ (Exame, 16/03/2026: 15% acima do limite; DARF código 6313; serviço gov.br de apuração; saldo em Bens e Direitos 06.02)"
+  ],
+  "rodape": "Conteúdo educativo • Fonte: Lei 14.790/2023 e Receita Federal",
+  "abertura": {
+    "leao": true,
+    "gancho": {
+      "linha1": "GANHOU EM BET?",
+      "destaque": "TEM IMPOSTO",
+      "linha2": "e quem paga é você"
+    }
+  },
+  "segmentos": [
+    {
+      "fala": "Ganhou dinheiro em bet este ano? Tem Imposto de Renda. E ele não vem descontado: quem paga é você, não a casa de apostas.",
+      "cartela": [
+        {"t": "Ganhou em bet?", "peso": "black", "tam": 84, "gap": 30},
+        {"caixa": "tem imposto", "cor": "vermelho", "tam": 90},
+        {"t": "e quem paga é você", "tam": 52, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "A conta é do ano inteiro: você soma os prêmios e tira as perdas, separando aposta esportiva de jogo on-line.",
+      "cartela": [
+        {"t": "A conta é anual", "peso": "black", "tam": 82, "gap": 30},
+        {"caixa": "prêmios - perdas", "cor": "dourado", "tam": 80},
+        {"t": "esporte e jogo on-line separados", "tam": 44, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Se esse lucro passar da faixa de isenção da tabela anual, você paga quinze por cento só sobre o que passou. Em 2025, a faixa foi de vinte e oito mil, quatrocentos e sessenta e sete reais.",
+      "cartela": [
+        {"t": "Passou da isenção?", "peso": "black", "tam": 78, "gap": 30},
+        {"caixa": "15% no excedente", "cor": "dourado", "tam": 80},
+        {"t": "faixa de 2025: R$ 28.467,20", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "O pagamento é por DARF, até o último dia útil de abril do ano seguinte. Isso é antes do prazo da declaração, fica de olho!",
+      "cartela": [
+        {"t": "Paga por DARF", "peso": "black", "tam": 86, "gap": 30},
+        {"caixa": "até o fim de abril", "cor": "vermelho", "tam": 76},
+        {"t": "do ano seguinte, antes da declaração", "tam": 40, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "A Receita tem um aplicativo no gov.br que faz essa conta e gera o valor do imposto.",
+      "cartela": [
+        {"t": "A Receita tem", "peso": "black", "tam": 86, "gap": 30},
+        {"caixa": "app que calcula", "cor": "verde", "tam": 82},
+        {"t": "no site do gov.br", "tam": 50, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "E o dinheiro parado na conta da bet em trinta e um de dezembro entra na declaração, em Bens e Direitos. Na dúvida, fale com seu contador.",
+      "cartela": [
+        {"t": "Saldo na bet", "peso": "black", "tam": 90, "gap": 30},
+        {"caixa": "Bens e Direitos", "cor": "verde", "tam": 82},
+        {"t": "na dúvida, fale com seu contador", "tam": 44, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Manda pro amigo que vive apostando e segue o Mata o Leão!",
+      "cartela": [
+        {"t": "Siga o", "tam": 60, "cor": "cinza", "gap": 10},
+        {"t": "MATA O LEÃO", "peso": "black", "tam": 120, "cor": "dourado", "gap": 10},
+        {"t": "imposto sem complicação", "peso": "semi", "tam": 52, "gap": 0}
+      ]
+    }
+  ],
+  "titulo_tiktok": "Ganhou em bet? Tem imposto",
+  "legenda": "Ganhou dinheiro em bet? Tem Imposto de Renda, e quem paga é você 🦁\n\n📊 A conta é anual: prêmios menos perdas, separando aposta esportiva de jogo on-line\n💸 15% só sobre o lucro que passar da faixa de isenção da tabela anual do IR (em 2025: R$ 28.467,20)\n📅 Não vem descontado: paga por DARF até o último dia útil de abril do ano seguinte, antes do prazo da declaração\n📱 A Receita tem um aplicativo no gov.br que faz a conta\n🏦 Saldo na conta da bet em 31/12 vai em Bens e Direitos\n\nNa dúvida sobre o seu caso, fale com seu contador. Você sabia que tinha que pagar? Conta aqui 👇\n\nConteúdo educativo • Fonte: Lei 14.790/2023 e Receita Federal\n\n#impostos #impostoderenda #bets #apostas #receitafederal #mataoleao"
+}
