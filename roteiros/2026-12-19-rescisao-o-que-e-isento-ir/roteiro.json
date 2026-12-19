@@ -1,0 +1,82 @@
+{
+  "titulo": "Foi demitido? O que é isento de IR na rescisão: FGTS sacado e multa de 40%, aviso prévio indenizado e férias indenizadas (vencidas ou proporcionais) com o terço não pagam IR (Lei 7.713/1988, art. 6º, V; Súmula 386 do STJ); saldo de salário, aviso prévio trabalhado e 13º proporcional são tributados, o 13º com cálculo separado",
+  "data": "2026-12-19",
+  "horario": "19:00",
+  "musica": "trilha-2-pop.mp3",
+  "volume_musica": 0.5,
+  "fontes": [
+    "https://stj.jus.br/publicacaoinstitucional/index.php/sumstj/article/download/5471/5594 (STJ, Súmula 386: 'São isentas de imposto de renda as indenizações de férias proporcionais e o respectivo adicional'; precedentes citam a Lei 7.713/1988, art. 6º, V: 'a indenização e o aviso prévio pagos por despedida ou rescisão de contrato de trabalho, até o limite garantido por lei', e a isenção do FGTS; férias vencidas não gozadas pagas na rescisão também isentas)",
+    "https://www.migalhas.com.br/depeso/89665/rfb-desobriga-empresas-de-reterem-ir-sobre-ferias-nao-gozadas (Migalhas: Solução de Divergência RFB 1/2009, Receita deixa de cobrar IR sobre 'férias não-gozadas – integrais, proporcionais ou em dobro – convertidas em pecúnia' pagas na rescisão, com o terço)",
+    "https://lopesbahia.com.br/direito-trabalhista/imposto-de-renda-na-rescisao/ (16/11/2026: isentos aviso prévio indenizado, férias indenizadas com 1/3, saque do FGTS, multa de 40%; tributados saldo de salário, aviso prévio trabalhado, 13º proporcional com tributação exclusiva na fonte)",
+    "https://investnews.com.br/financas/ferias-e-rescisa-descontos-ir-inss/amp/ (InvestNews, 09/11/2026: sem IR férias indenizadas e terço, aviso prévio indenizado, multa de 40%, FGTS; com IR saldo de salário, aviso prévio trabalhado, 13º proporcional com cálculo próprio, separado do salário)"
+  ],
+  "rodape": "Conteúdo educativo • Fonte: Lei 7.713/1988 e Súmula 386 do STJ",
+  "abertura": {
+    "leao": true,
+    "gancho": {
+      "linha1": "FOI DEMITIDO?",
+      "destaque": "NEM TUDO PAGA IR",
+      "linha2": "veja o que é isento"
+    }
+  },
+  "segmentos": [
+    {
+      "fala": "Foi demitido? Calma: nem tudo que cai na rescisão paga Imposto de Renda. Tem parte que é isenta por lei.",
+      "cartela": [
+        {"t": "Foi demitido?", "peso": "black", "tam": 88, "gap": 30},
+        {"caixa": "nem tudo paga IR", "cor": "vermelho", "tam": 80},
+        {"t": "tem parte isenta por lei", "tam": 50, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "O saque do FGTS e a multa de quarenta por cento que a empresa paga não têm imposto nenhum.",
+      "cartela": [
+        {"t": "FGTS + multa de 40%", "peso": "black", "tam": 74, "gap": 30},
+        {"caixa": "isentos", "cor": "verde", "tam": 96},
+        {"t": "sem Imposto de Renda", "tam": 50, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "O aviso prévio indenizado, aquele que você recebe sem trabalhar, também é isento.",
+      "cartela": [
+        {"t": "Aviso prévio", "peso": "black", "tam": 88, "gap": 30},
+        {"caixa": "indenizado: isento", "cor": "verde", "tam": 76},
+        {"t": "o que você recebe sem trabalhar", "tam": 44, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "E as férias pagas na rescisão, vencidas ou proporcionais, junto com o terço, ficam livres do IR. Isso está numa súmula do STJ.",
+      "cartela": [
+        {"t": "Férias na rescisão", "peso": "black", "tam": 78, "gap": 30},
+        {"caixa": "+ 1/3: isentas", "cor": "verde", "tam": 84},
+        {"t": "vencidas ou proporcionais (STJ)", "tam": 44, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Agora, saldo de salário, aviso prévio trabalhado e décimo terceiro pagam imposto, sim. E o décimo terceiro tem um cálculo separado.",
+      "cartela": [
+        {"t": "Paga imposto:", "peso": "black", "tam": 86, "gap": 30},
+        {"caixa": "salário e 13º", "cor": "vermelho", "tam": 86},
+        {"t": "e o aviso prévio trabalhado", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Confere o termo de rescisão. Se descontaram imposto do que é isento, fale com seu contador pra ver o que dá pra fazer.",
+      "cartela": [
+        {"t": "Confira o termo", "peso": "black", "tam": 84, "gap": 30},
+        {"caixa": "de rescisão", "cor": "dourado", "tam": 88},
+        {"t": "na dúvida, fale com seu contador", "tam": 44, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Manda pra quem tá saindo do emprego e segue o Mata o Leão!",
+      "cartela": [
+        {"t": "Siga o", "tam": 60, "cor": "cinza", "gap": 10},
+        {"t": "MATA O LEÃO", "peso": "black", "tam": 120, "cor": "dourado", "gap": 10},
+        {"t": "imposto sem complicação", "peso": "semi", "tam": 52, "gap": 0}
+      ]
+    }
+  ],
+  "titulo_tiktok": "Foi demitido? Nem tudo paga IR",
+  "legenda": "Foi demitido? Nem tudo que cai na rescisão paga Imposto de Renda 🦁\n\n✅ Saque do FGTS e multa de 40%: isentos\n✅ Aviso prévio indenizado (o que você recebe sem trabalhar): isento\n✅ Férias pagas na rescisão, vencidas ou proporcionais, com o terço: isentas (Súmula 386 do STJ)\n❌ Saldo de salário, aviso prévio trabalhado e 13º pagam imposto (o 13º com cálculo separado)\n\nConfira o seu termo de rescisão e, se descontaram IR do que é isento, fale com seu contador. Você já conferiu a sua? Conta aqui 👇\n\nConteúdo educativo • Fonte: Lei 7.713/1988 e Súmula 386 do STJ\n\n#impostos #impostoderenda #rescisao #fgts #demissao #direitostrabalhistas #mataoleao"
+}
