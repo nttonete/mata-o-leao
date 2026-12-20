@@ -1,0 +1,89 @@
+{
+  "titulo": "Último lote residual de restituição do IRPF 2026: consulta a partir das 9h de terça 22/12, crédito ao longo de 30/12; 141.594 restituições, R$ 498,5 milhões; inclui declarações de 2026 entregues fora do prazo ou com pendências resolvidas e restituições residuais de anos anteriores; consulta em Meu Imposto de Renda > Consultar minha restituição ou no app; crédito só em conta do titular, reagendamento no Banco do Brasil em até 1 ano",
+  "data": "2026-12-20",
+  "horario": "19:00",
+  "musica": "trilha-1-lofi.mp3",
+  "volume_musica": 0.28,
+  "fontes": [
+    "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-na-terca-feira-22-12 (Ministério da Fazenda/Receita, 18/12/2026: consulta 'a partir das 9h da terça-feira, dia 22/12'; 'O crédito bancário será realizado ao longo do dia 30 de dezembro'; 141.594 restituições, R$ 498.500.863,31; declarações 2026 fora do prazo e com pendências solucionadas, além de restituições residuais de exercícios anteriores; Meu Imposto de Renda > Consultar minha restituição; app da Receita; crédito só em conta do titular; reagendamento no BB em até 1 ano)",
+    "https://ndmais.com.br/economia/receita-federal-consulta-restituicoes-lote-residual-irpf-2026-pagamento-498-5-milhoes/ (ND+, 18/12/2026: 141.594 restituições, R$ 498,5 milhões, consulta às 9h de terça (22), pagamento 30/12, retificadora se houver pendência)",
+    "https://bh24horas.com.br/economia/receita-federal-abre-consulta-ao-ultimo-lote-residual-do-ir-na-terca-feira-22/ (BH 24 Horas, 18/12/2026: consulta a partir das 9h de terça (22), crédito ao longo do dia 30 de dezembro, inclui valores de exercícios anteriores, não vai pra conta de terceiro)"
+  ],
+  "rodape": "Conteúdo educativo • Fonte: Receita Federal",
+  "abertura": {
+    "leao": true,
+    "gancho": {
+      "linha1": "RESTITUIÇÃO ATRASADA?",
+      "destaque": "ÚLTIMO LOTE DO ANO",
+      "linha2": "consulta abre terça (22)"
+    }
+  },
+  "segmentos": [
+    {
+      "fala": "Caiu na malha fina ou entregou a declaração atrasada? Sua restituição pode sair agora, no último lote do ano.",
+      "cartela": [
+        {"t": "Restituição atrasada?", "peso": "black", "tam": 74, "gap": 30},
+        {"caixa": "último lote do ano", "cor": "dourado", "tam": 76},
+        {"t": "malha fina ou entrega atrasada", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "A consulta abre nesta terça, dia vinte e dois, às nove da manhã. E o dinheiro cai no dia trinta de dezembro.",
+      "cartela": [
+        {"t": "Consulta: terça (22), 9h", "peso": "black", "tam": 66, "gap": 30},
+        {"caixa": "dinheiro em 30/12", "cor": "verde", "tam": 80},
+        {"t": "crédito ao longo do dia", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "São cento e quarenta e um mil restituições, quase meio bilhão de reais.",
+      "cartela": [
+        {"t": "141 mil restituições", "peso": "black", "tam": 76, "gap": 30},
+        {"caixa": "R$ 498,5 milhões", "cor": "dourado", "tam": 84},
+        {"t": "no lote residual de dezembro", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Entram declarações deste ano enviadas fora do prazo ou que tinham pendência já resolvida, e também restituições de anos anteriores.",
+      "cartela": [
+        {"t": "Quem entra", "peso": "black", "tam": 88, "gap": 30},
+        {"caixa": "pendência resolvida", "cor": "verde", "tam": 74},
+        {"t": "ou entrega fora do prazo e anos anteriores", "tam": 40, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Pra consultar, entra no site da Receita, em Meu Imposto de Renda, e clica em Consultar minha restituição. Também dá pelo aplicativo.",
+      "cartela": [
+        {"t": "Meu Imposto de Renda", "peso": "black", "tam": 74, "gap": 30},
+        {"caixa": "Consultar restituição", "cor": "dourado", "tam": 70},
+        {"t": "no site ou no app da Receita", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "O dinheiro só cai em conta no seu nome. Se der problema no banco, dá pra reagendar com o Banco do Brasil em até um ano.",
+      "cartela": [
+        {"t": "Só em conta sua", "peso": "black", "tam": 84, "gap": 30},
+        {"caixa": "deu erro? reagende", "cor": "vermelho", "tam": 74},
+        {"t": "no Banco do Brasil, em até 1 ano", "tam": 44, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Não tá no lote? Confere o extrato da declaração no e-CAC. Pode ter pendência pra corrigir.",
+      "cartela": [
+        {"t": "Não tá no lote?", "peso": "black", "tam": 86, "gap": 30},
+        {"caixa": "confira o extrato", "cor": "dourado", "tam": 78},
+        {"t": "no e-CAC: pode ter pendência", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Manda pra quem tá esperando a restituição e segue o Mata o Leão!",
+      "cartela": [
+        {"t": "Siga o", "tam": 60, "cor": "cinza", "gap": 10},
+        {"t": "MATA O LEÃO", "peso": "black", "tam": 120, "cor": "dourado", "gap": 10},
+        {"t": "imposto sem complicação", "peso": "semi", "tam": 52, "gap": 0}
+      ]
+    }
+  ],
+  "titulo_tiktok": "Último lote de restituição do IR em 2026",
+  "legenda": "Sua restituição do IR ainda não caiu? Saiu o último lote residual do ano 🦁\n\n📅 Consulta a partir das 9h de terça (22/12)\n💰 Crédito ao longo do dia 30/12: 141.594 restituições, R$ 498,5 milhões\n✅ Entram declarações de 2026 entregues fora do prazo ou com pendência resolvida, e restituições de anos anteriores\n🔎 Consulta: site da Receita > Meu Imposto de Renda > Consultar minha restituição (ou no app)\n🏦 Só cai em conta no seu nome; se der erro, dá pra reagendar no Banco do Brasil em até 1 ano\n\nNão está no lote? Confira o extrato da declaração no e-CAC. Você está esperando a sua? Conta aqui 👇\n\nConteúdo educativo • Fonte: Receita Federal\n\n#impostos #impostoderenda #restituicao #malhafina #receitafederal #irpf #mataoleao"
+}
