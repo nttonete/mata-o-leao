@@ -1,0 +1,82 @@
+{
+  "titulo": "Motorista de aplicativo e IR: no transporte de passageiros só 60% do que recebe é tributável (40% vão em Rendimentos Isentos); vale para quem dirige o próprio carro ou carro alugado; app não retém imposto, carnê-leão mensal se a parte tributável passar da faixa de isenção; na declaração, 60% em Rendimentos Tributáveis Recebidos de PF; frete: 10% tributável",
+  "data": "2026-12-21",
+  "horario": "19:00",
+  "musica": "trilha-2-pop.mp3",
+  "volume_musica": 0.5,
+  "fontes": [
+    "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/pagamento/carne-leao/rendimentos (Receita Federal, Carnê-leão > Rendimentos: transporte de passageiros 'no mínimo 60% do total dos rendimentos recebidos'; cargas 'no mínimo 10%'; inclui taxistas e motoristas de aplicativos; serviço prestado pelo proprietário ou locatário do veículo)",
+    "https://www.band.com.br/economia/noticias/entenda-a-regra-de-10-e-60-para-motoristas-e-fretes-no-ir-2026-202603191710 (Band, 07/04/2026: parcela tributável de no mínimo 60% nas corridas e 10% nos fretes; a diferença vai em Rendimentos Isentos e Não Tributáveis)",
+    "https://www.contabeis.com.br/noticias/64595/motoristas-de-aplicativo-como-declarar-o-valor-das-corridas-no-ir/ (Contábeis: carnê-leão mensal sobre as corridas; 40% em Rendimentos Isentos e Não Tributáveis)",
+    "https://jovempan.com.br/noticias/economia/tudo-sobre-como-declarar-rendimentos-de-uber-e-99-no-imposto-de-renda-2026-e-deduzir-despesas.html (Jovem Pan, 08/02/2026: imposto não é retido pela Uber/99; 60% em Rendimentos Tributáveis Recebidos de PF, 40% em Isentos)"
+  ],
+  "rodape": "Conteúdo educativo • Fonte: Receita Federal",
+  "abertura": {
+    "leao": true,
+    "gancho": {
+      "linha1": "MOTORISTA DE APP?",
+      "destaque": "SÓ 60% É TRIBUTÁVEL",
+      "linha2": "regra da Receita"
+    }
+  },
+  "segmentos": [
+    {
+      "fala": "Motorista de aplicativo paga imposto de renda sobre tudo o que recebe das corridas? Não!",
+      "cartela": [
+        {"t": "Motorista de app", "peso": "black", "tam": 80, "gap": 30},
+        {"caixa": "IR sobre tudo? Não!", "cor": "vermelho", "tam": 76},
+        {"t": "entenda a regra dos 60%", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Pela regra da Receita, no transporte de passageiros, só sessenta por cento do que você recebe é tributável. Os outros quarenta ficam de fora.",
+      "cartela": [
+        {"t": "Transporte de passageiros", "peso": "black", "tam": 62, "gap": 30},
+        {"caixa": "60% tributável", "cor": "dourado", "tam": 88},
+        {"t": "os outros 40% ficam de fora", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Exemplo: recebeu cinco mil reais de corridas no mês? Só três mil entram na conta do imposto.",
+      "cartela": [
+        {"t": "Recebeu R$ 5 mil?", "peso": "black", "tam": 80, "gap": 30},
+        {"caixa": "conta só R$ 3 mil", "cor": "verde", "tam": 80},
+        {"t": "60% de R$ 5 mil", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "O aplicativo não desconta imposto. Então é você que faz o carnê-leão todo mês, e paga se a parte tributável passar da faixa de isenção.",
+      "cartela": [
+        {"t": "App não desconta", "peso": "black", "tam": 80, "gap": 30},
+        {"caixa": "carnê-leão mensal", "cor": "dourado", "tam": 78},
+        {"t": "paga se passar da isenção", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Na declaração anual, os sessenta por cento vão em rendimentos tributáveis recebidos de pessoa física. E os quarenta, em rendimentos isentos.",
+      "cartela": [
+        {"t": "Na declaração", "peso": "black", "tam": 84, "gap": 30},
+        {"caixa": "60% tributável de PF", "cor": "dourado", "tam": 70},
+        {"t": "40% em Rendimentos Isentos", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "A regra vale pra quem dirige o próprio carro ou um carro alugado. E no frete é diferente: só dez por cento é tributável.",
+      "cartela": [
+        {"t": "Carro próprio ou alugado", "peso": "black", "tam": 64, "gap": 30},
+        {"caixa": "frete: só 10%", "cor": "verde", "tam": 84},
+        {"t": "transporte de carga", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Ficou na dúvida no seu caso? Fala com seu contador. E manda pra um motorista de aplicativo e segue o Mata o Leão!",
+      "cartela": [
+        {"t": "Siga o", "tam": 60, "cor": "cinza", "gap": 10},
+        {"t": "MATA O LEÃO", "peso": "black", "tam": 120, "cor": "dourado", "gap": 10},
+        {"t": "imposto sem complicação", "peso": "semi", "tam": 52, "gap": 0}
+      ]
+    }
+  ],
+  "titulo_tiktok": "Motorista de app: só 60% paga IR",
+  "legenda": "Motorista de Uber, 99 ou outro app: você não paga IR sobre tudo que recebe 🦁\n\n🚗 No transporte de passageiros, só 60% do que você recebe é tributável; os outros 40% vão em Rendimentos Isentos\n📲 O aplicativo não desconta o imposto: é você que faz o carnê-leão todo mês e paga se a parte tributável passar da faixa de isenção\n📄 Na declaração anual: 60% em Rendimentos Tributáveis Recebidos de PF\n🚚 Frete é diferente: só 10% é tributável\n\nVale pra quem dirige o próprio carro ou um carro alugado. Ficou na dúvida no seu caso? Fale com seu contador. Conhece um motorista de app? Manda pra ele 👇\n\nConteúdo educativo • Fonte: Receita Federal\n\n#impostos #impostoderenda #motoristadeaplicativo #uber #carneleao #receitafederal #mataoleao"
+}
