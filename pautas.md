@@ -14,6 +14,7 @@ lei ou resolução. Temas com data ficam no topo e têm prioridade na semana cer
 - [ ] Simples: nova chance de optar pelo regime regular de IBS/CBS (março, valendo a partir de julho) — fevereiro/março
 
 ## Reforma tributária
+- [x] Reforma adiada: CBS, novas alíquotas do IBS e Imposto Seletivo passam para 1º/03/2027; jan-fev seguem PIS, Cofins, IPI, ICMS e ISS (acordo homologado por Toffoli, ADIs 8.053 e 8.071) — 22/12
 - [x] CBS e IBS em 1 minuto: quais impostos somem — 28/10
 - [x] Split payment: o imposto separado na hora do pagamento — 29/10
 - [x] O que muda na nota fiscal em 2027 — 22/11 (novas datas do Ato Conjunto 7/2026 para o Simples)
