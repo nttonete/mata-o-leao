@@ -1,0 +1,86 @@
+{
+  "titulo": "Reforma tributária adiada: Toffoli (STF) homologou em 21/12/2026, nas ADIs 8.053 e 8.071, acordo da União e do Comitê Gestor do IBS com confederações empresariais; CBS, novas alíquotas do IBS e Imposto Seletivo passam de 1º/01 para 1º/03/2027; em janeiro e fevereiro continuam PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS como em 2026; decisão já vale, referendo foi levado ao plenário presencial (destaque de Flávio Dino), sem data; adiamento 'excepcional, único e improrrogável'; notas fiscais e obrigações acessórias não foram adiadas automaticamente",
+  "data": "2026-12-22",
+  "horario": "19:00",
+  "musica": "trilha-1-lofi.mp3",
+  "volume_musica": 0.28,
+  "fontes": [
+    "https://www.migalhas.com.br/quentes/471035/toffoli-homologa-acordo-e-adia-reforma-tributaria-para-marco-de-2027 (Migalhas, 21/12/2026: Toffoli homologa nas ADIs 8.053 e 8.071; CBS, novas alíquotas do IBS e Imposto Seletivo para 1º/03/2027; jan-fev mantém regime vigente em 31/12/2026: PIS/Pasep, Cofins, IPI, IOF-Seguros, ICMS e ISS; 'excepcional, único e improrrogável'; efeito imediato, sujeito a referendo)",
+    "https://lefosse.com/noticias/alerta/stf-homologa-acordo-e-adia-para-1-de-marco-de-2027-o-inicio-da-cobranca-da-cbs-do-ibs-e-do-imposto-seletivo/ (Lefosse, 21/12/2026: partes União, CGIBS, CNI, CNA, CNC, CNT, CNS; eficácia não condicionada ao Plenário; adiamento não é dispensa geral das obrigações acessórias, seguir orientações da RFB e do CGIBS sobre documentos fiscais)",
+    "https://atlaspublico.com.br/stf/noticias/toffoli-homologa-acordo-e-adia-para-1-de-marco-de-2027-a-113337 (Atlas Público, 21/12/2026: eficácia imediata; adiamento excepcional, único e improrrogável)",
+    "https://www.comunidadecontabilbrasil.com/noticias/post/stf-homologa-acordo-e-adia-inicio-da-cobranca-de-cbs-ibs-e-imposto-mYarVDPtjaYio3Q (Comunidade Contábil, 21/12/2026: União e CGIBS; suspensão de 1º/01 a 28/02/2027)",
+    "https://cqcs.com.br/noticia/stf-homologa-acordo-e-adia-inicio-da-cobranca-da-reforma-tributaria-para-marco-de-2027 (CQCS/Sincor-SP, 22/12/2026: notas fiscais e demais obrigações acessórias não foram expressamente adiadas pelo acordo)",
+    "https://www.migalhas.com.br/quentes/471038/apos-fachin-convocar-sessao-extraordinaria-dino-pede-destaque-em-julgamento-sobre-reforma-tributaria (Migalhas, 21/12/2026: Dino pede destaque, referendo vai ao plenário presencial; decisão de Toffoli permanece válida)",
+    "https://www.congressoemfoco.com.br/noticia/132712/dino-leva-adiamento-da-reforma-tributaria-ao-plenario-fisico-do-stf (Congresso em Foco, 22/12/2026: sessão presencial ainda sem data; decisão permanece em vigor)",
+    "https://bpmoney.com.br/economia/toffoli-adia-cobranca-cbs-ibs-reforma-tributaria-marco-2027/ (BPMoney, 21/12/2026: CBS, IBS e Imposto Seletivo em 1º/03/2027)"
+  ],
+  "rodape": "Conteúdo educativo • Fonte: STF (ADIs 8.053 e 8.071)",
+  "abertura": {
+    "leao": true,
+    "gancho": {
+      "linha1": "REFORMA TRIBUTÁRIA",
+      "destaque": "ADIADA PRA MARÇO",
+      "linha2": "decisão do STF"
+    }
+  },
+  "segmentos": [
+    {
+      "fala": "Atenção! A cobrança da CBS, que ia começar em primeiro de janeiro, foi adiada.",
+      "cartela": [
+        {"t": "Atenção!", "peso": "black", "tam": 84, "gap": 30},
+        {"caixa": "CBS adiada", "cor": "vermelho", "tam": 88},
+        {"t": "não começa mais em janeiro", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "O ministro Dias Toffoli, do STF, homologou um acordo entre a União, o Comitê Gestor do IBS e confederações de empresas. A nova data é primeiro de março de 2027.",
+      "cartela": [
+        {"t": "Acordo homologado no STF", "peso": "black", "tam": 62, "gap": 30},
+        {"caixa": "1º de março de 2027", "cor": "dourado", "tam": 74},
+        {"t": "nova data de início", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Ficam pra março a CBS, as novas alíquotas do IBS e o Imposto Seletivo, o chamado imposto do pecado.",
+      "cartela": [
+        {"t": "O que fica pra março", "peso": "black", "tam": 70, "gap": 30},
+        {"caixa": "CBS • IBS • Seletivo", "cor": "dourado", "tam": 70},
+        {"t": "Seletivo = imposto do pecado", "tam": 44, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Mas não é imposto a menos: em janeiro e fevereiro continuam PIS, Cofins, IPI, ICMS e ISS, do jeito que é em 2026.",
+      "cartela": [
+        {"t": "Janeiro e fevereiro", "peso": "black", "tam": 72, "gap": 30},
+        {"caixa": "segue tudo como em 2026", "cor": "verde", "tam": 64},
+        {"t": "PIS, Cofins, IPI, ICMS e ISS", "tam": 44, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "A decisão já está valendo, mas ainda vai ser analisada pelo plenário do STF, em sessão presencial, sem data marcada.",
+      "cartela": [
+        {"t": "Já está valendo", "peso": "black", "tam": 80, "gap": 30},
+        {"caixa": "falta o plenário do STF", "cor": "dourado", "tam": 64},
+        {"t": "sessão presencial sem data", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Pelo acordo, esse adiamento é único e improrrogável. E nota fiscal e outras obrigações não foram adiadas automaticamente: confira com seu contador.",
+      "cartela": [
+        {"t": "Adiamento único", "peso": "black", "tam": 80, "gap": 30},
+        {"caixa": "nota fiscal: confira", "cor": "vermelho", "tam": 72},
+        {"t": "fale com seu contador", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Manda pra quem tem empresa e segue o Mata o Leão!",
+      "cartela": [
+        {"t": "Siga o", "tam": 60, "cor": "cinza", "gap": 10},
+        {"t": "MATA O LEÃO", "peso": "black", "tam": 120, "cor": "dourado", "gap": 10},
+        {"t": "imposto sem complicação", "peso": "semi", "tam": 52, "gap": 0}
+      ]
+    }
+  ],
+  "titulo_tiktok": "Reforma tributária adiada pra março",
+  "legenda": "A CBS não começa mais em 1º de janeiro 🦁\n\n⚖️ O ministro Dias Toffoli, do STF, homologou um acordo entre a União, o Comitê Gestor do IBS e confederações de empresas\n📅 CBS, novas alíquotas do IBS e Imposto Seletivo passam para 1º de março de 2027\n🧾 Em janeiro e fevereiro continuam PIS, Cofins, IPI, ICMS e ISS, como em 2026\n🏛️ A decisão já vale, mas ainda vai ao plenário do STF (sessão presencial sem data)\n\nPelo acordo, o adiamento é único e improrrogável. Nota fiscal e outras obrigações não foram adiadas automaticamente: confira com seu contador. Tem empresa? Salva e manda pro sócio 👇\n\nConteúdo educativo • Fonte: STF (ADIs 8.053 e 8.071)\n\n#impostos #reformatributaria #cbs #ibs #empreendedor #contabilidade #mataoleao"
+}
