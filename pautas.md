@@ -44,6 +44,7 @@ lei ou resolução. Temas com data ficam no topo e têm prioridade na semana cer
 - [x] Foi demitido? O que é isento de IR na rescisão: FGTS e multa de 40%, aviso prévio indenizado, férias indenizadas com 1/3 (Lei 7.713, art. 6º, V; Súmula 386 STJ) — 19/12
 - [x] Motorista de aplicativo: só 60% das corridas é tributável, 40% em Rendimentos Isentos; carnê-leão mensal; frete 10% — 21/12
 - [x] Quem pode ser dependente no IR: cônjuge/companheiro, filho até 21 (24 estudando), pais com renda até a isenção; R$ 2.275,08 por dependente; CPF; não vale em duas declarações (Lei 9.250, art. 35) — 16/12
+- [x] Duas rendas de até R$ 5 mil (2 empregos, salário + aposentadoria): cada fonte aplica a isenção sozinha, na declaração de 2027 soma tudo; limite anual R$ 60 mil / R$ 88.200 — 23/12
 
 ## Direitos da pessoa com deficiência
 - [x] Escola de filho autista abatida inteira no IR como despesa médica (Tema 324 TNU) — 26/10
