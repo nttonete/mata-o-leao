@@ -1,0 +1,82 @@
+{
+  "titulo": "Duas rendas de até R$ 5 mil em 2026 podem dar imposto a pagar na declaração de 2027 (Lei 15.270/2025): cada fonte pagadora aplica a redução só sobre o que ela paga; exemplo da Receita: dois salários de R$ 4 mil, sem retenção, R$ 8 mil/mês somados; redução anual zera o imposto até R$ 60 mil de renda tributável no ano e vai diminuindo até R$ 88.200; acima disso, sem redução; somar as rendas e falar com o contador ou pedir retenção maior",
+  "data": "2026-12-23",
+  "horario": "19:00",
+  "musica": "trilha-2-pop.mp3",
+  "volume_musica": 0.5,
+  "fontes": [
+    "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/janeiro/receita-divulga-nova-tabela-do-irpf-com-as-mudancas-apos-isencao-para-quem-ganha-ate-r-5-mil (Ministério da Fazenda/Receita, 07/01/2026, atualizado 26/10/2026: mensal até R$ 5.000 redução até R$ 312,89 zerando o imposto, transição até R$ 7.350; anual até R$ 60.000 redução até R$ 2.694,15 zerando o imposto, transição até R$ 88.200, acima sem redução; redutor anual limitado ao imposto apurado)",
+    "https://www.correiobraziliense.com.br/cbradar/alerta-da-receita-federal-sobre-o-imposto-de-renda-2027-pega-de-surpresa-quem-ganha-ate-r-5-mil/ (Correio Braziliense, 19/11/2026: cada empresa calcula a retenção olhando só o que ela paga; exemplo da Receita com duas rendas de R$ 4 mil; dois salários pequenos ou salário e aposentadoria podem ter imposto a pagar no ajuste; opção de autorizar retenção pela empresa)",
+    "https://www.fradema.com.br/duas-fontes-renda-isencao-5-mil-ir-2027/ (Fradema, 20/11/2026: cada pagador aplica a isenção só sobre o que paga, diferença aparece no ajuste anual; exemplo R$ 4 mil + R$ 4 mil)",
+    "https://diariodorio.com/economia/2026/12/07/irpf-2027-como-funcionara-a-declaracao-com-a-nova-isencao-e-o-risco-para-quem-teve-duas-rendas-em-2026.html (Diário do Rio, 07/12/2026: cada fonte aplicou o redutor de forma independente em 2026; somar as rendas e simular antes do fim do ano)"
+  ],
+  "rodape": "Conteúdo educativo • Fonte: Receita Federal (Lei 15.270/2025)",
+  "abertura": {
+    "leao": true,
+    "gancho": {
+      "linha1": "TEM DUAS RENDAS?",
+      "destaque": "CUIDADO NO IR 2027",
+      "linha2": "cada uma até R$ 5 mil"
+    }
+  },
+  "segmentos": [
+    {
+      "fala": "Tem dois empregos, ou salário e aposentadoria, e cada um paga até cinco mil? Cuidado com a declaração de 2027.",
+      "cartela": [
+        {"t": "Duas rendas até R$ 5 mil?", "peso": "black", "tam": 66, "gap": 30},
+        {"caixa": "cuidado no IR 2027", "cor": "vermelho", "tam": 76},
+        {"t": "2 empregos ou salário + aposentadoria", "tam": 40, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Em 2026, quem ganha até cinco mil por mês não tem imposto descontado. Mas cada fonte pagadora olha só o que ela mesma paga.",
+      "cartela": [
+        {"t": "Isenção até R$ 5 mil", "peso": "black", "tam": 70, "gap": 30},
+        {"caixa": "cada fonte olha só a sua", "cor": "dourado", "tam": 62},
+        {"t": "o desconto é por pagador", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "No exemplo da Receita, são dois salários de quatro mil. Nenhum desconta imposto, porque cada um fica abaixo de cinco mil.",
+      "cartela": [
+        {"t": "Exemplo da Receita", "peso": "black", "tam": 72, "gap": 30},
+        {"caixa": "R$ 4 mil + R$ 4 mil", "cor": "verde", "tam": 76},
+        {"t": "nenhum desconta imposto no mês", "tam": 44, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Só que, na declaração, a renda é somada: são oito mil por mês, noventa e seis mil reais no ano.",
+      "cartela": [
+        {"t": "Na declaração, soma tudo", "peso": "black", "tam": 64, "gap": 30},
+        {"caixa": "R$ 8 mil por mês", "cor": "dourado", "tam": 80},
+        {"t": "R$ 96 mil no ano", "tam": 50, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "E o desconto anual zera o imposto só até sessenta mil reais de renda tributável no ano, e vai diminuindo até oitenta e oito mil e duzentos. Acima disso, não tem desconto.",
+      "cartela": [
+        {"t": "Desconto anual", "peso": "black", "tam": 76, "gap": 30},
+        {"caixa": "zera até R$ 60 mil/ano", "cor": "verde", "tam": 64},
+        {"t": "acaba em R$ 88.200/ano", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Resultado: pode ter imposto a pagar no acerto. Some suas rendas, faça a conta e, se for o seu caso, fale com seu contador ou peça pra fonte reter mais.",
+      "cartela": [
+        {"t": "Pode ter imposto a pagar", "peso": "black", "tam": 64, "gap": 30},
+        {"caixa": "some suas rendas", "cor": "vermelho", "tam": 78},
+        {"t": "fale com seu contador", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Manda pra quem tem duas rendas e segue o Mata o Leão!",
+      "cartela": [
+        {"t": "Siga o", "tam": 60, "cor": "cinza", "gap": 10},
+        {"t": "MATA O LEÃO", "peso": "black", "tam": 120, "cor": "dourado", "gap": 10},
+        {"t": "imposto sem complicação", "peso": "semi", "tam": 52, "gap": 0}
+      ]
+    }
+  ],
+  "titulo_tiktok": "Duas rendas de até R$ 5 mil? Cuidado no IR",
+  "legenda": "Tem duas rendas de até R$ 5 mil? Cuidado com a declaração de 2027 🦁\n\n💼 Em 2026, cada fonte pagadora aplica a isenção só sobre o que ela paga\n🧮 Exemplo da Receita: dois salários de R$ 4 mil não têm desconto no mês, mas somam R$ 8 mil (R$ 96 mil no ano)\n📉 Na declaração, o desconto anual zera o imposto só até R$ 60 mil de renda tributável no ano e acaba em R$ 88.200\n⚠️ Quem tem dois empregos ou salário + aposentadoria pode ter imposto a pagar no acerto\n\nSome suas rendas e, se for o seu caso, fale com seu contador ou peça pra fonte reter mais. Você tem mais de uma renda? Manda pra quem tem 👇\n\nConteúdo educativo • Fonte: Receita Federal (Lei 15.270/2025)\n\n#impostos #impostoderenda #ir2027 #isencaoir #leao #mataoleao"
+}
