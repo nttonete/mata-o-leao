@@ -11,6 +11,7 @@ lei ou resolução. Temas com data ficam no topo e têm prioridade na semana cer
 - [x] Transação de pequeno valor da Receita (Edital 10/2026, adesão até 30/12) — 28/11
 - [x] MEI: pedido de enquadramento no Simei só em janeiro, até o último dia útil (29/01/2027); volta ao MEI não é automática — 12/12
 - [x] Prazos de dezembro com datas trocadas: DAS 21/12, folha e FGTS 18/12, 13º até 18/12, carnê-leão 30/12 — 14/12
+- [x] Salário mínimo de 2027 (R$ 1.743, Decreto 13.219/2026) e INSS do MEI de R$ 81,05 para R$ 87,15, a partir da guia de janeiro — 24/12
 - [ ] Simples: nova chance de optar pelo regime regular de IBS/CBS (março, valendo a partir de julho) — fevereiro/março
 
 ## Reforma tributária
