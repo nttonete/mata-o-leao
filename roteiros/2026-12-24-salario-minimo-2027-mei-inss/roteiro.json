@@ -1,0 +1,83 @@
+{
+  "titulo": "Salário mínimo de 2027 é R$ 1.743 (Decreto nº 13.219, de 23/12/2026, DOU edição extra), valendo a partir de 1º/01/2027 (hoje R$ 1.621); a contribuição do MEI ao INSS no DAS é 5% do salário mínimo e passa de R$ 81,05 para R$ 87,15 por mês; a guia também tem valor fixo de ICMS ou ISS conforme a atividade, valor final no PGMEI; o novo valor começa na guia de janeiro, que vence em fevereiro",
+  "data": "2026-12-24",
+  "horario": "19:00",
+  "musica": "trilha-1-lofi.mp3",
+  "volume_musica": 0.28,
+  "fontes": [
+    "https://atlaspublico.com.br/noticias/decreto-fixa-salario-minimo-em-rs-1-743-a-partir-de-1-de-114808 (Atlas Público, 23/12/2026: Decreto nº 13.219, de 23/12/2026, DOU edição extra, fixa o salário mínimo em R$ 1.743,00 a partir de 1º/01/2027; diário R$ 58,10)",
+    "https://blogdolago.com.br/salario-minimo-2027-r-1-743-e-o-que-muda-no-inss-bpc-e-mei/ (Blog do Lago, 24/12/2026: Decreto nº 13.219, DOU extra de 23/12/2026; INSS do MEI R$ 87,15, 5% de R$ 1.743; guia com valor novo é a de janeiro, com vencimento em fevereiro; valores finais na tabela do MEI)",
+    "https://bhaz.com.br/noticias/brasil/salario-minimo-de-2027-e-confirmado-em-r-1-743-veja-o-que-muda/ (BHAZ, 18/12/2026: R$ 1.743, alta de R$ 122 sobre R$ 1.621; contribuição do MEI ao INSS, 5% do mínimo, sobe de R$ 81,05 para R$ 87,15)",
+    "https://carricocontabilidade.com.br/salario-minimo-2027/ (Carriço Contabilidade, 15/12/2026: INSS do MEI de R$ 81,05 para R$ 87,15; competência de janeiro vence em fevereiro; base LC 123/2006, art. 18-A)",
+    "https://www.patrimonecontabilidade.com.br/blog/salario-minimo-2027-folha-pro-labore-das-mei (Patrimone Contabilidade, 21/12/2026: R$ 1.743 a partir de 1º/01/2027, sobre R$ 1.621; INSS do MEI R$ 87,15; guia de janeiro vence em fevereiro)"
+  ],
+  "rodape": "Conteúdo educativo • Fonte: Decreto 13.219/2026 e LC 123/2006",
+  "abertura": {
+    "leao": true,
+    "gancho": {
+      "linha1": "SALÁRIO MÍNIMO 2027",
+      "destaque": "R$ 1.743",
+      "linha2": "e a guia do MEI sobe"
+    }
+  },
+  "segmentos": [
+    {
+      "fala": "Saiu o salário mínimo de 2027: mil setecentos e quarenta e três reais. E se você é MEI, a sua guia vai subir.",
+      "cartela": [
+        {"t": "Salário mínimo 2027", "peso": "black", "tam": 68, "gap": 30},
+        {"caixa": "R$ 1.743", "cor": "dourado", "tam": 96},
+        {"t": "e a guia do MEI sobe", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "O decreto foi publicado no Diário Oficial no dia vinte e três de dezembro e vale a partir de primeiro de janeiro. Hoje, o mínimo é mil seiscentos e vinte e um.",
+      "cartela": [
+        {"t": "Decreto publicado em 23/12", "peso": "black", "tam": 60, "gap": 30},
+        {"caixa": "vale a partir de 1º/01", "cor": "verde", "tam": 66},
+        {"t": "hoje: R$ 1.621", "tam": 50, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "E por que isso mexe no MEI? Porque a contribuição pro INSS que vem no DAS é cinco por cento do salário mínimo.",
+      "cartela": [
+        {"t": "Por que mexe no MEI?", "peso": "black", "tam": 66, "gap": 30},
+        {"caixa": "INSS = 5% do mínimo", "cor": "dourado", "tam": 70},
+        {"t": "é a maior parte do DAS", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Então ela passa de oitenta e um reais e cinco centavos pra oitenta e sete reais e quinze centavos por mês.",
+      "cartela": [
+        {"t": "INSS do MEI por mês", "peso": "black", "tam": 66, "gap": 30},
+        {"caixa": "R$ 81,05 → R$ 87,15", "cor": "vermelho", "tam": 70},
+        {"t": "5% de R$ 1.743", "tam": 50, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Além disso, a guia tem um valor fixo de ICMS ou de ISS, conforme a sua atividade. O valor final, você confere no PGMEI, no Portal do Simples.",
+      "cartela": [
+        {"t": "+ ICMS ou ISS", "peso": "black", "tam": 72, "gap": 30},
+        {"caixa": "conforme a atividade", "cor": "verde", "tam": 66},
+        {"t": "valor final no PGMEI", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "E atenção: o valor novo começa na guia de janeiro, que vence em fevereiro. Vale ajustar o seu planejamento desde já.",
+      "cartela": [
+        {"t": "Quando começa?", "peso": "black", "tam": 72, "gap": 30},
+        {"caixa": "guia de janeiro", "cor": "dourado", "tam": 76},
+        {"t": "que vence em fevereiro", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Manda pro seu amigo MEI e segue o Mata o Leão!",
+      "cartela": [
+        {"t": "Siga o", "tam": 60, "cor": "cinza", "gap": 10},
+        {"t": "MATA O LEÃO", "peso": "black", "tam": 120, "cor": "dourado", "gap": 10},
+        {"t": "imposto sem complicação", "peso": "semi", "tam": 52, "gap": 0}
+      ]
+    }
+  ],
+  "titulo_tiktok": "Salário mínimo de R$ 1.743: guia do MEI sobe",
+  "legenda": "Salário mínimo de 2027 saiu: R$ 1.743. E a guia do MEI vai subir 🦁\n\n📜 Decreto publicado no Diário Oficial em 23/12, vale a partir de 1º de janeiro (hoje é R$ 1.621)\n🧾 A contribuição do MEI ao INSS no DAS é 5% do salário mínimo: passa de R$ 81,05 pra R$ 87,15 por mês\n➕ A guia ainda tem um valor fixo de ICMS ou ISS, conforme a atividade; o valor final aparece no PGMEI\n📅 O valor novo começa na guia de janeiro, que vence em fevereiro\n\nVocê é MEI? Manda pro amigo que também é 👇\n\nConteúdo educativo • Fonte: Decreto 13.219/2026 e LC 123/2006\n\n#impostos #mei #salariominimo #dasmei #simplesnacional #mataoleao"
+}
