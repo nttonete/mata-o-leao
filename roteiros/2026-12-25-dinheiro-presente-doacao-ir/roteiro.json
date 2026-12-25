@@ -1,0 +1,93 @@
+{
+  "titulo": "Ganhou dinheiro de presente? Doação em dinheiro é isenta de IR para quem recebe (Lei 7.713/1988, art. 6º, XVI); pode haver ITCMD, imposto estadual pago em regra por quem recebe, pela regra do estado de quem doou (dinheiro), alíquota varia por estado com teto de 8% e muitos estados têm limite de isenção; na declaração, quem recebe informa em Rendimentos Isentos e Não Tributáveis, código 14 (Transferências patrimoniais – doações e heranças), com nome e CPF do doador; quem doa informa em Doações Efetuadas, código 80 (doações em espécie); valor alto: fale com o contador",
+  "data": "2026-12-25",
+  "horario": "19:00",
+  "musica": "trilha-2-pop.mp3",
+  "volume_musica": 0.5,
+  "fontes": [
+    "https://www.sgp.uerj.br/site/images//anexos/L7713.pdf (Lei 7.713/1988, texto compilado do Planalto: art. 6º 'Ficam isentos do imposto de renda...' XVI - 'o valor dos bens adquiridos por doação ou herança')",
+    "https://investnews.com.br/financas/herancas-imposto-de-renda-2026/ (InvestNews, 27/02/2026: doação recebida 'não há IR federal para quem recebe, mas há incidência de ITCMD estadual')",
+    "https://www.seudinheiro.com/2026/financas-pessoais/como-declarar-doacoes-no-imposto-de-renda-2026-julw/ (Seu Dinheiro, 01/04/2026: doações isentas de IR, ITCMD estadual pago por quem recebe, dinheiro segue o estado do doador, limite de isenção varia; quem recebe: Rendimentos Isentos código 14; quem doa: código 80 em dinheiro, com nome e CPF)",
+    "https://www.santander.com.br/blog/declarar-heranca-ou-doacao-imposto-de-renda (Santander, IRPF 2026: '14 - Transferências patrimoniais - doações e heranças' com nome e CPF do doador; doador em Doações efetuadas '80 – Doações em espécie')",
+    "https://www.serasa.com.br/blog/imposto-sobre-doacao/ (Serasa, 03/06/2026: ITCMD estadual, progressivo, teto nacional de 8%, limite de isenção varia por estado; código 14 e código 80)",
+    "https://cnbsp.org.br/2026/01/15/cnb-cf-novas-regras-para-itcmd-e-itbi-entram-em-vigor-e-podem-deixar-herancas-doacoes-e-compras-de-imoveis-mais-caras/ (CNB/SP, 15/01/2026: alíquotas progressivas a partir de 2026 até o teto nacional de 8% fixado pelo Senado; devido ao estado do doador)",
+    "https://www.seudinheiro.com/2026/financas-pessoais/com-reforma-de-ir-doacao-pode-ser-taxada-em-ate-18-ja-no-ano-que-vem-entenda-rmjk/ (Seu Dinheiro, 17/12/2026: minuta da Receita sobre doações no imposto mínimo acima de R$ 600 mil/ano ainda sem versão final; por isso o vídeo só manda falar com o contador em valor alto)"
+  ],
+  "rodape": "Conteúdo educativo • Fonte: Lei 7.713/1988 e Receita Federal",
+  "abertura": {
+    "leao": true,
+    "gancho": {
+      "linha1": "GANHOU DINHEIRO",
+      "destaque": "DE PRESENTE?",
+      "linha2": "o Leão quer um pedaço?"
+    }
+  },
+  "segmentos": [
+    {
+      "fala": "Ganhou dinheiro de presente no Natal? Vamos ver se o Leão quer um pedaço.",
+      "cartela": [
+        {"t": "Ganhou dinheiro", "peso": "black", "tam": 72, "gap": 30},
+        {"caixa": "de presente?", "cor": "dourado", "tam": 90},
+        {"t": "o Leão quer um pedaço?", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Pra quem recebe, doação em dinheiro não paga Imposto de Renda. A lei federal coloca doação e herança como rendimento isento.",
+      "cartela": [
+        {"t": "Imposto de Renda?", "peso": "black", "tam": 70, "gap": 30},
+        {"caixa": "isento pra quem recebe", "cor": "verde", "tam": 64},
+        {"t": "Lei 7.713, art. 6º", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Mas pode ter um imposto estadual: o ITCMD. Em regra, quem paga é quem recebe. E, no caso de dinheiro, vale a regra do estado de quem doou.",
+      "cartela": [
+        {"t": "Mas pode ter", "peso": "black", "tam": 72, "gap": 30},
+        {"caixa": "ITCMD (estadual)", "cor": "vermelho", "tam": 76},
+        {"t": "pago por quem recebe", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "A alíquota muda de estado pra estado, com teto de oito por cento, e muitos estados têm um limite de isenção. Confira no site da Secretaria da Fazenda do seu estado.",
+      "cartela": [
+        {"t": "Muda por estado", "peso": "black", "tam": 72, "gap": 30},
+        {"caixa": "teto de 8%", "cor": "dourado", "tam": 90},
+        {"t": "muitos têm limite de isenção", "tam": 44, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "E na declaração? Quem recebeu informa em Rendimentos Isentos, no código catorze, com o nome e o CPF de quem doou.",
+      "cartela": [
+        {"t": "Quem recebeu declara", "peso": "black", "tam": 64, "gap": 30},
+        {"caixa": "Rendimentos Isentos • 14", "cor": "verde", "tam": 58},
+        {"t": "com nome e CPF de quem doou", "tam": 44, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "E quem doou informa na ficha Doações Efetuadas, no código oitenta, que é o de doação em dinheiro.",
+      "cartela": [
+        {"t": "Quem doou declara", "peso": "black", "tam": 68, "gap": 30},
+        {"caixa": "Doações Efetuadas • 80", "cor": "dourado", "tam": 60},
+        {"t": "doação em dinheiro", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Doação de valor alto? Fale com o seu contador antes.",
+      "cartela": [
+        {"t": "Valor alto?", "peso": "black", "tam": 80, "gap": 30},
+        {"caixa": "fale com o contador", "cor": "verde", "tam": 70},
+        {"t": "cada caso é um caso", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Manda pra quem ganhou presente e segue o Mata o Leão!",
+      "cartela": [
+        {"t": "Siga o", "tam": 60, "cor": "cinza", "gap": 10},
+        {"t": "MATA O LEÃO", "peso": "black", "tam": 120, "cor": "dourado", "gap": 10},
+        {"t": "imposto sem complicação", "peso": "semi", "tam": 52, "gap": 0}
+      ]
+    }
+  ],
+  "titulo_tiktok": "Dinheiro de presente paga imposto?",
+  "legenda": "Ganhou dinheiro de presente no Natal? Veja se o Leão leva um pedaço 🦁🎁\n\n✅ Pra quem recebe, doação em dinheiro é isenta de Imposto de Renda (Lei 7.713/1988)\n🏛️ Pode ter ITCMD, imposto estadual: em regra pago por quem recebe, com teto de 8% e limite de isenção que muda de estado pra estado\n🧾 Na declaração: quem recebeu informa em Rendimentos Isentos, código 14, com nome e CPF de quem doou; quem doou informa em Doações Efetuadas, código 80\n💬 Valor alto? Fale com o seu contador antes\n\nVocê ganhou ou deu dinheiro de presente este ano? Conta aqui 👇\n\nConteúdo educativo • Fonte: Lei 7.713/1988 e Receita Federal\n\n#impostos #impostoderenda #doacao #itcmd #natal #mataoleao"
+}
