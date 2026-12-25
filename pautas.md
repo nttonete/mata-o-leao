@@ -63,3 +63,4 @@ lei ou resolução. Temas com data ficam no topo e têm prioridade na semana cer
 - [x] Mega da Virada: quanto o Leão leva do prêmio e como fica o bolão — 02/12 (30% na fonte, P&R IRPF 2026 perguntas 316/317)
 - [x] MEI levou multa por declaração atrasada? Redução de 90% pagando em 30 dias da notificação (LC 123, art. 38-B) — 15/12
 - [x] Ganhou em bet? 15% sobre o prêmio líquido anual acima da faixa de isenção, DARF até o fim de abril do ano seguinte, saldo em Bens e Direitos (Lei 14.790/2023) — 17/12
+- [x] Ganhou dinheiro de presente? Doação isenta de IR pra quem recebe, pode ter ITCMD estadual (teto 8%); códigos 14 (quem recebe) e 80 (quem doa) — 25/12
