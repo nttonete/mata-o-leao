@@ -1,0 +1,81 @@
+{
+  "titulo": "Poupança paga Imposto de Renda? Rendimento da poupança de pessoa física é isento de IR (Receita, Perguntas e Respostas IRPF); mas quem declara precisa informar: saldo em Bens e Direitos, grupo 04 (Aplicações e Investimentos), código 01 (depósito em caderneta de poupança), se passar de R$ 140 em 31/12; rendimento do ano em Rendimentos Isentos e Não Tributáveis, pelo botão de rendimento isento no próprio item; valores no informe de rendimentos do banco; conta conjunta ou dúvida: fale com o contador",
+  "data": "2026-12-26",
+  "horario": "19:00",
+  "musica": "trilha-1-lofi.mp3",
+  "volume_musica": 0.28,
+  "fontes": [
+    "https://www.portaltributario.com.br/irpf/quais-sao-os-ativos-que-produzem-rendimentos-isentos-ou.htm (reprodução do Perguntas e Respostas IRPF da Receita: 'São isentos do imposto sobre a renda ou tributados à alíquota zero: I - os rendimentos auferidos por pessoa física em contas de depósitos de poupança')",
+    "https://www.seudinheiro.com/2026/financas-pessoais/como-declarar-contas-correntes-contas-de-pagamento-e-poupanca-no-imposto-de-renda-2026-julw/ (Seu Dinheiro, 30/03/2026: 'Mesmo isenta de IR, poupança precisa ser declarada'; grupo 04 código 01; saldo acima de R$ 140 em 31/12; rendimento em Rendimentos Isentos código 12, pelo botão no item; valores do informe de rendimentos; conta conjunta com CPF do outro titular)",
+    "https://blog.nubank.com.br/como-declarar-poupanca-imposto-de-renda/ (Nubank, atualizado 27/07/2026: poupança isenta; Grupo 4 código 01 'Depósito em conta poupança'; saldo superior a R$ 140; botão Rendimentos Isentos em Rendimentos Associados)"
+  ],
+  "rodape": "Conteúdo educativo • Fonte: Receita Federal (Perguntas e Respostas IRPF)",
+  "abertura": {
+    "leao": true,
+    "gancho": {
+      "linha1": "DINHEIRO NA",
+      "destaque": "POUPANÇA",
+      "linha2": "paga imposto?"
+    }
+  },
+  "segmentos": [
+    {
+      "fala": "Tem dinheiro na poupança? Ela paga Imposto de Renda? E precisa declarar? Vem que eu te explico.",
+      "cartela": [
+        {"t": "Dinheiro na", "peso": "black", "tam": 72, "gap": 30},
+        {"caixa": "poupança", "cor": "dourado", "tam": 96},
+        {"t": "paga imposto? precisa declarar?", "tam": 42, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Pra pessoa física, o rendimento da poupança é isento de Imposto de Renda. Isso tá nas regras da própria Receita Federal.",
+      "cartela": [
+        {"t": "Rendimento da poupança", "peso": "black", "tam": 62, "gap": 30},
+        {"caixa": "isento de IR", "cor": "verde", "tam": 84},
+        {"t": "pra pessoa física", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Mas isento não quer dizer escondido. Se você declara Imposto de Renda, a poupança tem que entrar na declaração.",
+      "cartela": [
+        {"t": "Isento não é", "peso": "black", "tam": 72, "gap": 30},
+        {"caixa": "escondido", "cor": "vermelho", "tam": 90},
+        {"t": "quem declara precisa informar", "tam": 44, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "O saldo vai em Bens e Direitos, no grupo quatro, código um, que é o de depósito em poupança. Vale pra conta com mais de cento e quarenta reais em trinta e um de dezembro.",
+      "cartela": [
+        {"t": "Saldo: Bens e Direitos", "peso": "black", "tam": 62, "gap": 30},
+        {"caixa": "grupo 04 • código 01", "cor": "dourado", "tam": 64},
+        {"t": "acima de R$ 140 em 31/12", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "E o rendimento do ano vai em Rendimentos Isentos e Não Tributáveis. Dá pra lançar pelo próprio item da poupança, no botão de rendimento isento.",
+      "cartela": [
+        {"t": "Rendimento do ano", "peso": "black", "tam": 68, "gap": 30},
+        {"caixa": "Rendimentos Isentos", "cor": "verde", "tam": 66},
+        {"t": "pelo botão no item da poupança", "tam": 42, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Os valores certos estão no informe de rendimentos do seu banco. Conta conjunta ou ficou na dúvida? Fale com o seu contador.",
+      "cartela": [
+        {"t": "Os valores estão no", "peso": "black", "tam": 64, "gap": 30},
+        {"caixa": "informe do banco", "cor": "dourado", "tam": 72},
+        {"t": "dúvida? fale com o contador", "tam": 44, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Manda pra quem guarda dinheiro na poupança e segue o Mata o Leão!",
+      "cartela": [
+        {"t": "Siga o", "tam": 60, "cor": "cinza", "gap": 10},
+        {"t": "MATA O LEÃO", "peso": "black", "tam": 120, "cor": "dourado", "gap": 10},
+        {"t": "imposto sem complicação", "peso": "semi", "tam": 52, "gap": 0}
+      ]
+    }
+  ],
+  "titulo_tiktok": "Poupança paga imposto?",
+  "legenda": "Poupança paga Imposto de Renda? E precisa declarar? 🦁💰\n\n✅ Pra pessoa física, o rendimento da poupança é isento de IR\n🧾 Mas quem declara precisa informar: o saldo vai em Bens e Direitos, grupo 04, código 01 (conta com mais de R$ 140 em 31/12)\n📄 O rendimento do ano vai em Rendimentos Isentos e Não Tributáveis; os valores estão no informe de rendimentos do banco\n💬 Conta conjunta ou dúvida? Fale com o seu contador\n\nVocê já declarou sua poupança? Conta aqui 👇\n\nConteúdo educativo • Fonte: Receita Federal (Perguntas e Respostas IRPF)\n\n#impostos #impostoderenda #poupanca #declaracao #financaspessoais #mataoleao"
+}
