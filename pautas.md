@@ -64,3 +64,4 @@ lei ou resolução. Temas com data ficam no topo e têm prioridade na semana cer
 - [x] MEI levou multa por declaração atrasada? Redução de 90% pagando em 30 dias da notificação (LC 123, art. 38-B) — 15/12
 - [x] Ganhou em bet? 15% sobre o prêmio líquido anual acima da faixa de isenção, DARF até o fim de abril do ano seguinte, saldo em Bens e Direitos (Lei 14.790/2023) — 17/12
 - [x] Ganhou dinheiro de presente? Doação isenta de IR pra quem recebe, pode ter ITCMD estadual (teto 8%); códigos 14 (quem recebe) e 80 (quem doa) — 25/12
+- [x] Poupança paga IR? Rendimento isento pra pessoa física, mas quem declara informa saldo (Bens e Direitos 04/01, acima de R$ 140) e rendimento em Rendimentos Isentos — 26/12
