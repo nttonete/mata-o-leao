@@ -1,0 +1,82 @@
+{
+  "titulo": "Vender 10 dias de férias paga IR? O abono pecuniário (conversão de até 1/3 das férias em dinheiro, CLT art. 143) não é tributado pelo IR na fonte nem na Declaração de Ajuste Anual (IN RFB 936/2009, art. 1º); as férias gozadas continuam tributadas; na declaração o abono vai em Rendimentos Isentos e Não Tributáveis; se houve desconto e foi declarado como tributável, retificadora e restituição em até 5 anos da retenção (IN 936, arts. 2º e 4º); dúvida: contador",
+  "data": "2026-12-27",
+  "horario": "19:00",
+  "musica": "trilha-2-pop.mp3",
+  "volume_musica": 0.5,
+  "fontes": [
+    "https://www.normaslegais.com.br/legislacao/inrfb936_2009.htm (IN RFB 936/2009, art. 1º: abono pecuniário de férias do art. 143 da CLT 'não serão tributados pelo imposto de renda na fonte nem na Declaração de Ajuste Anual'; art. 2º: retificadora excluindo de 'rendimentos tributáveis' e informando em 'rendimentos isentos e não tributáveis'; art. 4º: prazo de 5 anos da retenção indevida)",
+    "https://www.contabeis.com.br/noticias/1001/irrf-abono-pecuniario/ (Contábeis, reproduz a IN 936/2009 e o procedimento de retificadora)",
+    "https://seucreditodigital.com.br/imposto-de-renda-2026-abono-pecuniario/ (Seu Crédito Digital, 06/05/2026: abono pecuniário é rendimento isento e não tributável; CLT permite converter até 1/3 das férias; férias tradicionais têm IR e vão em Rendimentos Tributáveis Recebidos de PJ)",
+    "https://www.normaslegais.com.br/legislacao/solucao-de-consulta-disit-srrf-10021-2025.htm (SC Disit/SRRF 10.021/2025: férias pagas com o terço constitucional são tributadas no mês do pagamento, em separado)"
+  ],
+  "rodape": "Conteúdo educativo • Fonte: Receita Federal (IN RFB 936/2009) e CLT, art. 143",
+  "abertura": {
+    "leao": true,
+    "gancho": {
+      "linha1": "VENDER",
+      "destaque": "10 DIAS",
+      "linha2": "de férias paga imposto?"
+    }
+  },
+  "segmentos": [
+    {
+      "fala": "Vai vender dez dias das suas férias? Esse dinheiro não paga Imposto de Renda. Vem que eu te explico.",
+      "cartela": [
+        {"t": "Vendeu 10 dias", "peso": "black", "tam": 72, "gap": 30},
+        {"caixa": "das férias?", "cor": "dourado", "tam": 96},
+        {"t": "esse dinheiro não paga IR", "tam": 44, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Pela CLT, você pode trocar até um terço das férias por dinheiro. Isso tem nome: abono pecuniário.",
+      "cartela": [
+        {"t": "Até 1/3 das férias", "peso": "black", "tam": 66, "gap": 30},
+        {"caixa": "abono pecuniário", "cor": "dourado", "tam": 72},
+        {"t": "CLT, artigo 143", "tam": 46, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "E a Receita Federal tem uma instrução normativa dizendo que o abono não paga Imposto de Renda: nem descontado pela empresa, nem na declaração.",
+      "cartela": [
+        {"t": "Abono pecuniário", "peso": "black", "tam": 66, "gap": 30},
+        {"caixa": "isento de IR", "cor": "verde", "tam": 84},
+        {"t": "nem na fonte, nem na declaração", "tam": 40, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Mas atenção: os dias de férias que você tira de verdade continuam pagando Imposto de Renda normalmente.",
+      "cartela": [
+        {"t": "Férias que você tira", "peso": "black", "tam": 64, "gap": 30},
+        {"caixa": "pagam IR", "cor": "vermelho", "tam": 90},
+        {"t": "normalmente", "tam": 48, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Na declaração, o abono vai em Rendimentos Isentos e Não Tributáveis, e não junto com o salário. Confira como ele veio no informe de rendimentos da empresa.",
+      "cartela": [
+        {"t": "Na declaração", "peso": "black", "tam": 72, "gap": 30},
+        {"caixa": "Rendimentos Isentos", "cor": "verde", "tam": 66},
+        {"t": "confira o informe da empresa", "tam": 42, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Descontaram imposto do abono e você declarou como tributável? Dá pra fazer uma retificadora e pedir de volta, em até cinco anos. Na dúvida, fale com o seu contador.",
+      "cartela": [
+        {"t": "Descontaram IR?", "peso": "black", "tam": 72, "gap": 30},
+        {"caixa": "retificadora", "cor": "dourado", "tam": 84},
+        {"t": "até 5 anos pra pedir de volta", "tam": 42, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Manda pra quem vai vender as férias e segue o Mata o Leão!",
+      "cartela": [
+        {"t": "Siga o", "tam": 60, "cor": "cinza", "gap": 10},
+        {"t": "MATA O LEÃO", "peso": "black", "tam": 120, "cor": "dourado", "gap": 10},
+        {"t": "imposto sem complicação", "peso": "semi", "tam": 52, "gap": 0}
+      ]
+    }
+  ],
+  "titulo_tiktok": "Vender férias paga imposto?",
+  "legenda": "Vender 10 dias de férias paga Imposto de Renda? 🦁🏖️\n\n✅ O abono pecuniário (trocar até 1/3 das férias por dinheiro, CLT art. 143) não paga IR: nem na fonte, nem na declaração (IN RFB 936/2009)\n⚠️ Os dias de férias que você tira continuam pagando IR normalmente\n🧾 Na declaração, o abono vai em Rendimentos Isentos e Não Tributáveis\n🔁 Descontaram IR e você declarou como tributável? Retificadora em até 5 anos. Dúvida? Fale com o seu contador\n\nVocê vai vender férias em 2027? Conta aqui 👇\n\nConteúdo educativo • Fonte: Receita Federal (IN RFB 936/2009) e CLT\n\n#impostos #impostoderenda #ferias #clt #trabalhador #mataoleao"
+}
