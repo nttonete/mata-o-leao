@@ -1,0 +1,190 @@
+{
+  "titulo": "Recibo médico de papel? Desde 1º/01/2025 médicos, dentistas, psicólogos, fisioterapeutas, fonoaudiólogos e terapeutas ocupacionais que atendem como pessoa física emitem o recibo pelo Receita Saúde (IN RFB 2.240/2024), no app da Receita; clínica com CNPJ segue com nota fiscal (Dmed); recibo vai para a declaração pré-preenchida e aparece no perfil Paciente; recibo de 2026 não emitido pode ser feito com data retroativa até o último dia de fevereiro de 2027 (ADE Cofis 11/2025); sem recibo eletrônico a Receita não confere automaticamente e a chance de malha aumenta",
+  "data": "2026-12-28",
+  "horario": "19:00",
+  "musica": "trilha-1-lofi.mp3",
+  "volume_musica": 0.28,
+  "fontes": [
+    "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/auditoria-fiscal/conformidade/perguntas-e-respostas-receita-saude (Receita Federal, P&R Receita Saúde v2.1, out/2025: IN RFB 2.240/2024; obrigatório a partir de 1º/01/2025 para dentistas, fisioterapeutas, fonoaudiólogos, médicos, psicólogos e terapeutas ocupacionais como pessoa física; recibo na pré-preenchida e no Perfil Paciente; sem Receita Saúde não há verificação automática e há maior probabilidade de malha; emissão retroativa até o último dia de fevereiro do ano seguinte; multa R$ 100 por mês)",
+    "https://www.normaslegais.com.br/legislacao/ato-declaratorio-executivo-cofis-11-2025.htm (ADE Cofis 11/2025, art. 1º: emissão retroativa até o último dia de fevereiro do primeiro ano subsequente ao pagamento)",
+    "https://portal.cfm.org.br/noticias/desde-1o-de-janeiro-medicos-devem-emitir-recibos-fiscais-pelo-receita-saude (CFM, 07/01/2025: obrigatório desde 1º/01/2025, IN RFB 2.240/24, lista das seis profissões, PJ informa pela Dmed, recibo na pré-preenchida do paciente)",
+    "https://www.folhape.com.br/economia/aplicativo-receita-saude-passa-a-ser-obrigatorio-a-partir-desta-quarta/381697/ (Agência Brasil via Folha PE, 01/01/2025: profissionais pessoas físicas dispensam o papel; mesmas seis profissões; PJ fora)",
+    "https://jornalcontabil.com.br/noticia/receita-fixa-novo-prazo-para-emissao-de-recibos-retroativos-de-saude/ (Jornal Contábil, 03/02/2026: pagamentos de 2026, retroativo até fevereiro de 2027; recibos aparecem na pré-preenchida)",
+    "https://rrtcontabilidade.com.br/recibo-medico-irpf-2026/ (RRT Contabilidade, 2026: recibo eletrônico exigido desde 1º/01/2025; clínicas com CNPJ emitem nota fiscal; multa R$ 100 por mês)"
+  ],
+  "rodape": "Conteúdo educativo • Fonte: Receita Federal (IN RFB 2.240/2024 e ADE Cofis 11/2025)",
+  "abertura": {
+    "leao": true,
+    "gancho": {
+      "linha1": "RECIBO MÉDICO",
+      "destaque": "DE PAPEL?",
+      "linha2": "cuidado no Imposto de Renda"
+    }
+  },
+  "segmentos": [
+    {
+      "fala": "Pagou médico, dentista ou psicólogo particular e o recibo veio em papel? Presta atenção, que isso pesa no Imposto de Renda.",
+      "cartela": [
+        {
+          "t": "Recibo de consulta",
+          "peso": "black",
+          "tam": 70,
+          "gap": 30
+        },
+        {
+          "caixa": "em papel?",
+          "cor": "dourado",
+          "tam": 96
+        },
+        {
+          "t": "presta atenção no IR",
+          "tam": 44,
+          "cor": "cinza",
+          "gap": 0
+        }
+      ]
+    },
+    {
+      "fala": "Desde 2025, esses profissionais, atendendo como pessoa física, emitem o recibo pelo Receita Saúde, no aplicativo da Receita.",
+      "cartela": [
+        {
+          "t": "Desde 2025",
+          "peso": "black",
+          "tam": 72,
+          "gap": 30
+        },
+        {
+          "caixa": "Receita Saúde",
+          "cor": "verde",
+          "tam": 84
+        },
+        {
+          "t": "recibo eletrônico, no app da Receita",
+          "tam": 38,
+          "cor": "cinza",
+          "gap": 0
+        }
+      ]
+    },
+    {
+      "fala": "Vale pra médico, dentista, psicólogo, fisioterapeuta, fonoaudiólogo e terapeuta ocupacional. Clínica com CNPJ segue com nota fiscal.",
+      "cartela": [
+        {
+          "t": "Médico, dentista, psicólogo,",
+          "peso": "black",
+          "tam": 50,
+          "gap": 14
+        },
+        {
+          "t": "fisio, fono e terapeuta ocupacional",
+          "peso": "black",
+          "tam": 44,
+          "gap": 30
+        },
+        {
+          "caixa": "pessoa física",
+          "cor": "dourado",
+          "tam": 80
+        },
+        {
+          "t": "clínica com CNPJ: nota fiscal",
+          "tam": 40,
+          "cor": "cinza",
+          "gap": 0
+        }
+      ]
+    },
+    {
+      "fala": "O recibo vai direto pra sua declaração pré-preenchida, e dá pra conferir no aplicativo, no perfil Paciente.",
+      "cartela": [
+        {
+          "t": "O recibo vai direto",
+          "peso": "black",
+          "tam": 66,
+          "gap": 30
+        },
+        {
+          "caixa": "pra pré-preenchida",
+          "cor": "verde",
+          "tam": 70
+        },
+        {
+          "t": "confira no app, perfil Paciente",
+          "tam": 40,
+          "cor": "cinza",
+          "gap": 0
+        }
+      ]
+    },
+    {
+      "fala": "Faltou recibo de algum pagamento de 2026? Peça ao profissional: ele pode emitir com data retroativa até o fim de fevereiro de 2027.",
+      "cartela": [
+        {
+          "t": "Faltou recibo de 2026?",
+          "peso": "black",
+          "tam": 62,
+          "gap": 30
+        },
+        {
+          "caixa": "peça o retroativo",
+          "cor": "dourado",
+          "tam": 72
+        },
+        {
+          "t": "prazo: fim de fevereiro de 2027",
+          "tam": 40,
+          "cor": "cinza",
+          "gap": 0
+        }
+      ]
+    },
+    {
+      "fala": "Sem recibo eletrônico, a Receita avisa que não confere a despesa automaticamente, e a chance de malha fina aumenta. Na dúvida, fale com o seu contador.",
+      "cartela": [
+        {
+          "t": "Sem recibo eletrônico",
+          "peso": "black",
+          "tam": 62,
+          "gap": 30
+        },
+        {
+          "caixa": "mais risco de malha",
+          "cor": "vermelho",
+          "tam": 68
+        },
+        {
+          "t": "na dúvida, fale com o contador",
+          "tam": 40,
+          "cor": "cinza",
+          "gap": 0
+        }
+      ]
+    },
+    {
+      "fala": "Manda pra quem faz terapia ou tratamento e segue o Mata o Leão!",
+      "cartela": [
+        {
+          "t": "Siga o",
+          "tam": 60,
+          "cor": "cinza",
+          "gap": 10
+        },
+        {
+          "t": "MATA O LEÃO",
+          "peso": "black",
+          "tam": 120,
+          "cor": "dourado",
+          "gap": 10
+        },
+        {
+          "t": "imposto sem complicação",
+          "peso": "semi",
+          "tam": 52,
+          "gap": 0
+        }
+      ]
+    }
+  ],
+  "titulo_tiktok": "Recibo médico de papel vale no IR?",
+  "legenda": "Seu recibo de médico, dentista ou psicólogo ainda é de papel? 🦁🧾\n\n✅ Desde 2025, médico, dentista, psicólogo, fisioterapeuta, fonoaudiólogo e terapeuta ocupacional que atendem como pessoa física emitem o recibo pelo Receita Saúde, no app da Receita (IN RFB 2.240/2024)\n🏥 Clínica com CNPJ continua com nota fiscal\n📲 O recibo vai pra sua declaração pré-preenchida e aparece no app, no perfil Paciente\n⏰ Faltou recibo de 2026? O profissional pode emitir com data retroativa até o fim de fevereiro de 2027\n⚠️ Sem recibo eletrônico, a Receita não confere a despesa automaticamente e a chance de malha fina aumenta. Dúvida? Fale com o seu contador\n\nSeus recibos já aparecem no app? Conta aqui 👇\n\nConteúdo educativo • Fonte: Receita Federal (IN RFB 2.240/2024 e ADE Cofis 11/2025)\n\n#impostos #impostoderenda #receitasaude #saude #malhafina #mataoleao"
+}
