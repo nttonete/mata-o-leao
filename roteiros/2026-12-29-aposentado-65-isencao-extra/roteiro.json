@@ -1,0 +1,85 @@
+{
+  "titulo": "Aposentado com 65 anos ou mais tem parcela isenta extra no IR (Lei 7.713/1988, art. 6º, XV): a partir do mês em que completa 65 anos, R$ 1.903,98 por mês de aposentadoria, pensão, reserva ou reforma (INSS ou previdência complementar) ficam isentos, e o 13º tem parcela igual; no ano, até R$ 24.751,74; salário, aluguel e aplicações ficam de fora; limite é um só por mês, não multiplica por fonte pagadora; na declaração vai em Rendimentos Isentos e Não Tributáveis, o excedente é tributável",
+  "data": "2026-12-29",
+  "horario": "19:00",
+  "musica": "trilha-2-pop.mp3",
+  "volume_musica": 0.5,
+  "fontes": [
+    "https://www.legjur.com/legislacao/art/lei_00114822007-2 (Lei 11.482/2007, art. 2º, redação do art. 6º, XV, da Lei 7.713/1988: aposentadoria e pensão, transferência para a reserva remunerada ou reforma, pagos pela Previdência Social ou por entidade de previdência privada, a partir do mês em que o contribuinte completar 65 anos)",
+    "https://www.band.com.br/economia/como-declarar-a-parcela-extra-de-aposentadoria-no-ir-2026 (Band: R$ 1.903,98 por mês, também no 13º; regime oficial ou previdência complementar; limite não se multiplica pelo número de fontes; excedente em Rendimentos Tributáveis de PJ)",
+    "https://www.band.com.br/economia/como-funciona-a-parcela-isenta-dupla-para-aposentados-no-ir-2026 (Band: R$ 24.751,74 ao ano, 12 meses + 13º; começa no mês em que completa 65 anos; aluguel, salário e aplicações não têm a parcela; limite global)",
+    "https://www.seudinheiro.com/2026/financas-pessoais/como-declarar-aposentadoria-no-imposto-de-renda-2026-julw/ (Seu Dinheiro: Rendimentos Isentos e Não Tributáveis; 13º também R$ 1.903,98; total até R$ 24.751,74; uma parcela isenta só no total)",
+    "https://investnews.com.br/financas/idosos-imposto-de-renda-isencao-ir2026/ (InvestNews: R$ 1.903,98 por mês para 65+)",
+    "https://www.contabeis.com.br/noticias/75725/ir-isencao-extra-para-maiores-de-65/ (Contábeis: R$ 1.903,98 por mês e 13º no mesmo valor; diverge ao excluir previdência privada, contrariando o texto da lei)"
+  ],
+  "rodape": "Conteúdo educativo • Fonte: Lei 7.713/1988, art. 6º, XV",
+  "abertura": {
+    "leao": true,
+    "gancho": {
+      "linha1": "APOSENTADO 65+",
+      "destaque": "ISENÇÃO EXTRA",
+      "linha2": "no Imposto de Renda"
+    }
+  },
+  "segmentos": [
+    {
+      "fala": "Aposentado com sessenta e cinco anos ou mais tem uma isenção extra no Imposto de Renda. Você sabia disso?",
+      "cartela": [
+        {"t": "Aposentado com 65+", "peso": "black", "tam": 68, "gap": 30},
+        {"caixa": "isenção extra", "cor": "dourado", "tam": 90},
+        {"t": "no Imposto de Renda", "tam": 44, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "A partir do mês em que você faz sessenta e cinco anos, mil novecentos e três reais e noventa e oito centavos por mês da aposentadoria ficam livres de imposto.",
+      "cartela": [
+        {"t": "Por mês, ficam isentos", "peso": "black", "tam": 62, "gap": 30},
+        {"caixa": "R$ 1.903,98", "cor": "verde", "tam": 96},
+        {"t": "a partir do mês em que faz 65", "tam": 40, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "E o décimo terceiro tem essa mesma parcela. No ano, dá até vinte e quatro mil, setecentos e cinquenta e um reais isentos.",
+      "cartela": [
+        {"t": "13º tem a mesma parcela", "peso": "black", "tam": 60, "gap": 30},
+        {"caixa": "R$ 24.751,74", "cor": "dourado", "tam": 90},
+        {"t": "isentos no ano, com o 13º", "tam": 40, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Vale pra aposentadoria, pensão, reserva ou reforma, do INSS ou de previdência complementar. Salário e aluguel ficam de fora.",
+      "cartela": [
+        {"t": "Aposentadoria, pensão,", "peso": "black", "tam": 58, "gap": 14},
+        {"t": "reserva ou reforma", "peso": "black", "tam": 58, "gap": 30},
+        {"caixa": "INSS ou previdência", "cor": "verde", "tam": 68},
+        {"t": "salário e aluguel: não", "tam": 40, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Recebe de duas fontes, tipo INSS e previdência privada? O limite é um só por mês, não dobra.",
+      "cartela": [
+        {"t": "Duas aposentadorias?", "peso": "black", "tam": 64, "gap": 30},
+        {"caixa": "o limite não dobra", "cor": "vermelho", "tam": 70},
+        {"t": "é um só por mês, somando tudo", "tam": 40, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Na declaração, essa parte vai em Rendimentos Isentos e Não Tributáveis, e o que passar dela é tributável. Na dúvida, fale com o seu contador.",
+      "cartela": [
+        {"t": "Na declaração", "peso": "black", "tam": 68, "gap": 30},
+        {"caixa": "Rendimentos Isentos", "cor": "dourado", "tam": 68},
+        {"t": "o que passar disso é tributável", "tam": 40, "cor": "cinza", "gap": 0}
+      ]
+    },
+    {
+      "fala": "Manda pro seu pai, sua mãe ou seus avós e segue o Mata o Leão!",
+      "cartela": [
+        {"t": "Siga o", "tam": 60, "cor": "cinza", "gap": 10},
+        {"t": "MATA O LEÃO", "peso": "black", "tam": 120, "cor": "dourado", "gap": 10},
+        {"t": "imposto sem complicação", "peso": "semi", "tam": 52, "gap": 0}
+      ]
+    }
+  ],
+  "titulo_tiktok": "Aposentado 65+ tem isenção extra no IR",
+  "legenda": "Aposentado com 65 anos ou mais paga menos Imposto de Renda. Sabia? 🦁👵👴\n\n✅ A partir do mês em que faz 65 anos, R$ 1.903,98 por mês da aposentadoria, pensão, reserva ou reforma ficam isentos (Lei 7.713/1988, art. 6º, XV)\n🎁 O 13º tem a mesma parcela: no ano, até R$ 24.751,74 isentos\n🏦 Vale pra INSS e previdência complementar. Salário, aluguel e aplicações ficam de fora\n⚠️ Recebe de duas fontes? O limite é um só por mês, não dobra\n📝 Na declaração, vai em Rendimentos Isentos e Não Tributáveis; o que passar é tributável. Dúvida? Fale com o seu contador\n\nTem alguém de 65+ aí na família? Marca aqui 👇\n\nConteúdo educativo • Fonte: Lei 7.713/1988, art. 6º, XV\n\n#impostos #impostoderenda #aposentados #aposentadoria #inss #mataoleao"
+}
