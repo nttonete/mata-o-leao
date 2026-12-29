@@ -47,6 +47,7 @@ lei ou resolução. Temas com data ficam no topo e têm prioridade na semana cer
 - [x] Quem pode ser dependente no IR: cônjuge/companheiro, filho até 21 (24 estudando), pais com renda até a isenção; R$ 2.275,08 por dependente; CPF; não vale em duas declarações (Lei 9.250, art. 35) — 16/12
 - [x] Duas rendas de até R$ 5 mil (2 empregos, salário + aposentadoria): cada fonte aplica a isenção sozinha, na declaração de 2027 soma tudo; limite anual R$ 60 mil / R$ 88.200 — 23/12
 - [x] Recibo de médico, dentista, psicólogo etc. pessoa física é eletrônico (Receita Saúde, IN RFB 2.240/2024): vai pra pré-preenchida; retroativo de 2026 até fim de fevereiro/2027 (ADE Cofis 11/2025) — 28/12
+- [x] Aposentado com 65+: parcela isenta extra de R$ 1.903,98/mês, também no 13º (até R$ 24.751,74/ano), INSS ou previdência complementar, limite único por mês (Lei 7.713, art. 6º, XV) — 29/12
 
 ## Direitos da pessoa com deficiência
 - [x] Escola de filho autista abatida inteira no IR como despesa médica (Tema 324 TNU) — 26/10
